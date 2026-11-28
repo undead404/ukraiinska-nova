@@ -3083,6 +3083,10 @@
       {
         "time": "2026-06-25T21:20:44.046Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-11-28T21:57:02.051Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -3150,6 +3154,10 @@
       {
         "time": "2026-06-25T21:20:44.046Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-11-28T21:57:02.051Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -7917,5 +7925,43 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kE1X2IIZq3Q0wh2Tx0Dh9hypw1J6Aj9KU"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-11-28T21:57:02.052Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Slyzexx"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/0iRkRK_qjALm6Z8M3USYb3kmCWRbxCBiG2YKEZiLANgQLB6tJvoxeTUAFtlUBpp7SP-hUOnBB7XoHWs=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "Happy freak",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_nmOIlPkUts_dL9VRfF0itywwyIZkQnUXk"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-11-28T21:57:02.052Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Slyzexx"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/ixQPEZ1QUcxWnDXzKBfUiwxi4soZ205ONTv-V5OF8lpgs-ROjfXauE8gE4q2r0zTc-sVebkwv1bmWtOZ=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "Cloud night",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_mEtRZq6mlfBOYQKSBylVSfAbQsY1Hn-T8"
   }
 ]

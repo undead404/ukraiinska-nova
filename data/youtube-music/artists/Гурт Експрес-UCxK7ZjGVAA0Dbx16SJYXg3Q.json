@@ -2337,6 +2337,10 @@
       {
         "time": "2026-08-25T21:04:08.310Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-11-28T21:54:00.216Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -2358,6 +2362,10 @@
       {
         "time": "2026-07-31T21:46:54.476Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-11-28T21:54:00.216Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -2408,6 +2416,10 @@
       {
         "time": "2026-08-25T21:04:08.310Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-11-28T21:54:00.216Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -2570,5 +2582,68 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kZff6OvR4ZtOBK78XaFXKHg_TD4BKIrhY"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-11-28T21:54:00.216Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Гурт Експрес"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/mhTwhOcyJGu5FVu8TwESvUzAjWY9UTMQdOnKQS1TX0WyyPOk-91XBGZ6WcTMi_dryEVLkgCkP-S0rMI=w544-h544-l90-rj",
+    "releaseDate": "2013",
+    "tags": [
+      "pop"
+    ],
+    "title": "Українські застольні пісні, Ч. 6",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_npkdtYrFVhkLIZYj38y8C8X-JkQLGgg98"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-11-28T21:54:00.216Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Гурт Експрес"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/YcHcHOklvorFUVnL087gEZj1Shj06KdYZgO_DjtRZDwgKwswuSA4TfB2DHFhk_fsm2iX__BnYM9PvB5coA=w544-h544-l90-rj",
+    "releaseDate": "2006",
+    "tags": [
+      "pop"
+    ],
+    "title": "Українські застольні пісні",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_mQj9P-G1NuUzCbvwT3teZFB1WAybg94p8"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-11-28T21:54:00.216Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Гурт Експрес"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/RHLwFG7DMvtHfgAFR8glPkGBiE8-IZJ1x7zaUW6jlP8pKzYiw3p1pwbFOd6ClOXoGO-OGAeZK4TUqR-5_w=w544-h544-l90-rj",
+    "releaseDate": "2006",
+    "tags": [
+      "pop"
+    ],
+    "title": "Українські застольні пісні, Ч. 2",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_mA9XSNJLK4J2SX8-zVSL-YOnmObzMC-1I"
   }
 ]

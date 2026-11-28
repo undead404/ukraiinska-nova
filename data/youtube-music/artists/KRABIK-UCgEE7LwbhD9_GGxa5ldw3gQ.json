@@ -1480,5 +1480,24 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_lgYse2zrJi4LNCP1SlW_8tZrd9dPoLTzk"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-11-28T21:55:59.416Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "KRABIK"
+    ],
+    "artistsPopularity": 1,
+    "imageUrl": "https://yt3.googleusercontent.com/s3z_Icsdmnv1vD9XPlFAoQEAj2cqs28ZpLTsSa8vdtNcbCeEIgVXz2rnGdAyFFQV8c-z31v9mV3Aopo=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "Малинові губи",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_lExmZnKnKNOMadk-m6srF0EyJIMENgEfU"
   }
 ]
