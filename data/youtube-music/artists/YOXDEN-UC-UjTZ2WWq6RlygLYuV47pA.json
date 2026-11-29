@@ -1804,6 +1804,10 @@
       {
         "time": "2026-11-26T03:12:28.427Z",
         "type": "LOST"
+      },
+      {
+        "time": "2026-11-29T03:20:50.432Z",
+        "type": "FOUND"
       }
     ],
     "artists": [
@@ -1830,6 +1834,10 @@
       {
         "time": "2026-11-26T03:12:28.427Z",
         "type": "LOST"
+      },
+      {
+        "time": "2026-11-29T03:20:50.432Z",
+        "type": "FOUND"
       }
     ],
     "artists": [
@@ -1846,5 +1854,27 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_n6QIPZS52CMXyiMJmRb4W415tt6jhlvxA"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-11-29T03:20:50.433Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "YOXDEN"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/-LAoP13pbz2ac3dwT2x1x0USvFi1g-vPGDJ6U4Px5aK80o2fHT-cRVaU0WqvZ6UhWRWLWjfUT3__UzX8=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "dance",
+      "electronic"
+    ],
+    "title": "МАНЮНІ",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_lN313U2ylci9T3D97JdT7P736QjQzhuJ4"
   }
 ]
