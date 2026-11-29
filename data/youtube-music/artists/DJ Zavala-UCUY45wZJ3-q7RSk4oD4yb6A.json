@@ -1016,6 +1016,10 @@
       {
         "time": "2026-05-17T12:06:32.382Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-11-29T12:40:40.135Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -1024,6 +1028,25 @@
     "artistsPopularity": 3,
     "imageUrl": "https://lh3.googleusercontent.com/N_3ExuYVqbQrLAy365a97jsbVe_7XEWJnmEEkl8RsZA1luyfzEkpbKpCvALk-48hJ9dfdbh80eeG7tsM=w544-h544-l90-rj",
     "releaseDate": "2019",
+    "tags": [],
+    "title": "Get Started (Roland Remix)",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_ld7WklAeCG3asIBZndtvSiBV9Ty7-bqPM"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-11-29T12:40:40.135Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "DJ Zavala"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/N_3ExuYVqbQrLAy365a97jsbVe_7XEWJnmEEkl8RsZA1luyfzEkpbKpCvALk-48hJ9dfdbh80eeG7tsM=w544-h544-l90-rj",
+    "releaseDate": "2020",
     "tags": [],
     "title": "Get Started (Roland Remix)",
     "totalTracks": null,

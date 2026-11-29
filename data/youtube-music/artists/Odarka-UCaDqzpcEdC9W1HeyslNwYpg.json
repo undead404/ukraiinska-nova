@@ -2277,5 +2277,24 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_nuqe62vHrMeYxzGxb2JKXc0S8j7KBlYmA"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-11-29T12:41:36.659Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Odarka"
+    ],
+    "artistsPopularity": 2,
+    "imageUrl": "https://yt3.googleusercontent.com/sbGtCtmhk8d994FFg_jWUw5ZXMhYUWFQJ5na4o6c6BKKonXsHEIsg2WRTufZ9a3GZNVvVLe80vgQyxqe=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "Tokio",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_lEnXfVo5QBq2Hg8fHnGOu4zY_TGQSjiYc"
   }
 ]

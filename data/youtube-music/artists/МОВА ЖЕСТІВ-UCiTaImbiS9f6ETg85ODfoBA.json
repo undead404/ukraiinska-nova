@@ -440,6 +440,10 @@
       {
         "time": "2026-08-21T12:02:52.060Z",
         "type": "LOST"
+      },
+      {
+        "time": "2026-11-29T12:39:21.956Z",
+        "type": "FOUND"
       }
     ],
     "artists": [
@@ -463,6 +467,10 @@
       {
         "time": "2026-08-21T12:02:52.060Z",
         "type": "LOST"
+      },
+      {
+        "time": "2026-11-29T12:39:21.956Z",
+        "type": "FOUND"
       }
     ],
     "artists": [
@@ -486,6 +494,10 @@
       {
         "time": "2026-08-21T12:02:52.060Z",
         "type": "LOST"
+      },
+      {
+        "time": "2026-11-29T12:39:21.956Z",
+        "type": "FOUND"
       }
     ],
     "artists": [
@@ -509,6 +521,10 @@
       {
         "time": "2026-08-21T12:02:52.060Z",
         "type": "LOST"
+      },
+      {
+        "time": "2026-11-29T12:39:21.956Z",
+        "type": "FOUND"
       }
     ],
     "artists": [
@@ -532,6 +548,10 @@
       {
         "time": "2026-08-21T12:02:52.060Z",
         "type": "LOST"
+      },
+      {
+        "time": "2026-11-29T12:39:21.956Z",
+        "type": "FOUND"
       }
     ],
     "artists": [
@@ -578,6 +598,10 @@
       {
         "time": "2026-08-21T12:02:52.060Z",
         "type": "LOST"
+      },
+      {
+        "time": "2026-11-29T12:39:21.956Z",
+        "type": "FOUND"
       }
     ],
     "artists": [
@@ -775,5 +799,100 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_nj2Y-s-gUaZz-i8RddJe9ma6catrsNORQ"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-11-29T12:39:21.956Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "МОВА"
+    ],
+    "artistsPopularity": 1,
+    "imageUrl": "https://yt3.googleusercontent.com/BfsMQLZHJwHTPl7lD95xe4huIvbx-l0kLeOZ190ocToCRIE7CPomP3w8vb8YVn3sGQHqO-voGfPpbvkC=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "Я люблю твої тихі затоки",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_nSgaJ68Ei4Lcqz1r5EhijbIc2tKB_7n1Q"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-11-29T12:39:21.956Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "МОВА"
+    ],
+    "artistsPopularity": 1,
+    "imageUrl": "https://yt3.googleusercontent.com/wCx-b9SqJnUIVV79DfAA3rjoIXwSYw8NPc3yzDxpJUefbNJLM_bmPeK8Tq3cc2XNq_txQ0S_lKpYv7ZoGg=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "Ой чия ж то крайня хатка (Live)",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_kcOn25fhG5YhqXV2JEKVQbSuLCyp4Zk14"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-11-29T12:39:21.956Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "МОВА"
+    ],
+    "artistsPopularity": 1,
+    "imageUrl": "https://yt3.googleusercontent.com/q4goJvsHquCkdJUpXGS-2THmjCQJsObUms0qZxuDJtHmji4kHM7MzHI6WDkxOAUQLty9AGd7q4eQL4I=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "Усміхнися мені (Live)",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_mdal5m30i0g8mGxFsoUkMARxdmhNGqIog"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-11-29T12:39:21.956Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "МОВА"
+    ],
+    "artistsPopularity": 1,
+    "imageUrl": "https://yt3.googleusercontent.com/Job081aBeNBhKyfxQsB0GPoeFOWRn3_pm8eDiZX9tZ48pYXOP1caIYehNKIThV46Sz439WMIZG9rc3k=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "Катерина (Live)",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_kTj884nEFl1QksALNZErTA_DlbtXLvIlk"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-11-29T12:39:21.956Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "МОВА"
+    ],
+    "artistsPopularity": 1,
+    "imageUrl": "https://yt3.googleusercontent.com/PtBvZWdUGhZpbxv4_L416Top86FM6fsJ4VwWuy9mPXkhKsG4tipGkuGGZfgpeP6ezTps1O0VfTox9Fo=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "Зелен клен (Live)",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_m3oDgkv_yxqdYFsgIy4nKDtVYzSLn0yz4"
   }
 ]
