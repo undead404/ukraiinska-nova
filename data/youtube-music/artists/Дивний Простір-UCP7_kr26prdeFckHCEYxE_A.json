@@ -734,5 +734,24 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_n8XCvBZTNyYzpOfUVqzsU53l-Iqm8kkd8"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-11-29T20:56:51.504Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Дивний Простір"
+    ],
+    "artistsPopularity": 2,
+    "imageUrl": "https://yt3.googleusercontent.com/zLrVmA8zJ33S1l3MCHRUaDKXNtiXEtusoC36jKs_PnOioyIpWticYcR8CllQv7fDWS0vr2FTSds83unm=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "Листопад (Punk Rock version)",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_l-ILoIpR7NsVveknoNIbQmWqiTX50RJx0"
   }
 ]

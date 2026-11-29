@@ -1829,5 +1829,24 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_ln6aRD2dUzPwnZjVwZfKyvOwc-dNu654Y"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-11-29T21:00:02.474Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Yaroslav Tretiak"
+    ],
+    "artistsPopularity": 2,
+    "imageUrl": "https://yt3.googleusercontent.com/hjNSzmrvlLQBjoS4TvFlok3RW7llgDvqALNK3rBtN6jEXEs658Irhll3MSGmCsrxdr2tQOL7YRMuVQrT=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "Avelis",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_kbNX_rWfLRHHpd2t0QR3XWl4gkYPcarIo"
   }
 ]

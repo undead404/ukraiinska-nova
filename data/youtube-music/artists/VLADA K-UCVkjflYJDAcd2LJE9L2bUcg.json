@@ -835,5 +835,24 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_mEunAO9q5COmNqVRirGcKMJmYCe8XcL3Y"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-11-29T20:59:40.924Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "VLADA K"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/5m5pNpF7PqUCfpp5kImg-0VTQD-YdKjpKXK2fmS-B0LJq-eZJmo_d9Vd3SQYvdWeteI9LLz6oRvqF_hK=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "МІЙ СВІТ",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_mSCMxSrZ0b7jW3dmQPoBr6iaIdHN9_E_c"
   }
 ]
