@@ -269,5 +269,26 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kVHcpxmq7fc9BgSNlVSa95OlwepoQ_BgU"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-11-30T14:32:52.948Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "ROMA TUZ"
+    ],
+    "artistsPopularity": 2,
+    "imageUrl": "https://yt3.googleusercontent.com/wZ1nB0scfUeRJMfGrN8d_OMiiQp6tLSuNnP9m_PdPVaTWHqg-nX48_ratE4YSGhcQAZ2Eds_YouKPr3GGg=w544-h544-l90-rj",
+    "releaseDate": "2024",
+    "tags": [
+      "pop"
+    ],
+    "title": "Батарея",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_kasujmtcBa3iRdGPLIcVPuoG83r-a22vM"
   }
 ]
