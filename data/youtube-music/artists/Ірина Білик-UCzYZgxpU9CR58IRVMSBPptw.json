@@ -462,6 +462,10 @@
       {
         "time": "2026-08-08T02:35:43.801Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-11-30T02:58:07.967Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -695,5 +699,26 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_lOA_w5KUoieelMFLxe16RVSsJPRHphCzM"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-11-30T02:58:07.967Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Ірина Білик"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/ENMQsOYupPsUYIC02fqgqUPddNSRhXrLMMXITcSL7FWeeYP_JTxd32J7xnMVRSPYI1xVm-M-Ixrn2Bbmig=w544-h544-l90-rj",
+    "releaseDate": "2010",
+    "tags": [
+      "pop"
+    ],
+    "title": "Na Bis",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_k_ImjIgEW3ILPdsK28yreztoTmsuwd8-U"
   }
 ]

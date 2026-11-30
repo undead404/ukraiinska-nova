@@ -531,5 +531,24 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_k1djoadBlqZtYdRhLxXKxeyEuDaCLFbRs"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-11-30T02:58:40.935Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Уляна Шуба"
+    ],
+    "artistsPopularity": 2,
+    "imageUrl": "https://yt3.googleusercontent.com/O9X2WKKXPeYFrWpm13blOXUHSp4zIOpg-pzDaNlk2XrafYOOehE9JhkttId33hf1CKy1ROlBDYJArIxKnw=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "Накипіло",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_kA3eeLxEMgWEu73V4D6j7YNMaDtdIA1r8"
   }
 ]
