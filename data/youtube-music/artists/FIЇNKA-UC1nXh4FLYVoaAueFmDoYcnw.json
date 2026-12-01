@@ -1305,5 +1305,26 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_nE93rVZeARbCOgSeCK-EayHBPfZ9_LuBs"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-01T05:10:29.261Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "FIЇNKA"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/x5c72I2ddVMIvnhug73KZjQqoxeTeXhIWY-ZYcqVNPmqJ7AXqR7ruw3jqAZ9VG2nEZb4cuZNHbrcQPe1=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "pop"
+    ],
+    "title": "Привіт з Карпат",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_nDUdEhaRjy2YSmEiYkzE9LsL4aWO0nSXw"
   }
 ]

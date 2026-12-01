@@ -913,6 +913,10 @@
       {
         "time": "2026-10-18T05:13:20.788Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-12-01T05:12:02.184Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -929,5 +933,27 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_lyFEBPVHCH5WuARI3Pt-Y80Qk5f4lzqgk"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-01T05:12:02.184Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "PATSYKI Z FRANEKA"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/zeN-zv-uDcZRk4Jy0bqLOeptIMcchJDOk11xmxD3Ft0ebeQb9tbWBPUr1puIt0kVNMJOMvewFD13hUmN=w544-h544-l90-rj",
+    "releaseDate": "2023",
+    "tags": [
+      "pop",
+      "pop rap"
+    ],
+    "title": "Rain in Miami",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_kOyUTjIDqix3Ugr0U06QkTVTspoHjqddY"
   }
 ]

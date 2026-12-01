@@ -240,5 +240,27 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_nuxXqe5BfuoezhYY7wq0AtaeK65-jszQw"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-01T05:10:56.383Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "HORIZON"
+    ],
+    "artistsPopularity": 4,
+    "imageUrl": "https://yt3.googleusercontent.com/ildWfasuj4I3eID906od105Pct3iyKXG5gqSnAR1LCTIa_5so7OYC-53eOewn2Hlf_mUj8qPEpnUJk8A=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "hardcore",
+      "Stoner Rock"
+    ],
+    "title": "Sweet Holidays",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_m_PA06en8pKl5YwY0w7T_YM6ktFozSGWI"
   }
 ]

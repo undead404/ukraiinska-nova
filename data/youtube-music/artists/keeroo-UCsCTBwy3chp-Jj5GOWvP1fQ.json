@@ -2993,5 +2993,24 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_nzHBp0sXAWKtPggxx4FVaLGOk40yHVEvQ"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-01T05:11:12.588Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "keeroo"
+    ],
+    "artistsPopularity": 2,
+    "imageUrl": "https://yt3.googleusercontent.com/hsxr5FE-JhMESCj8AvXZiciixx0B9X2uxEbo3pR8mKOrxC6E-UedVsGGlJ7KepsREWE727SHnzUjVtA9=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "Посеред осені",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_m5vbEdxyjm8xIRUAoiDOHUVPBrt0g18-0"
   }
 ]

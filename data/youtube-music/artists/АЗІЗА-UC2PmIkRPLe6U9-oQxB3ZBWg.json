@@ -546,5 +546,26 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_nyNTsgMa9gq7NclWb-uxiLjfwNpkZuZow"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-01T05:09:18.332Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "АЗІЗА"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/CyHCOg2OtsvvAPd4vCs7pky081SAMCRaaMZAQLW8uwpQR4n0tdVpzDHknNKyLFEnxfiCov4lJDZYO0E=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "pop"
+    ],
+    "title": "Вітер",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_lZaE2v7yj7JPRaXSV_stNfsymDpyQZiQQ"
   }
 ]

@@ -697,5 +697,26 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_lOUWU6hM5EfQPOfXMe0S5Ni9iAyEraYw4"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-01T05:11:26.318Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "KONO"
+    ],
+    "artistsPopularity": 4,
+    "imageUrl": "https://yt3.googleusercontent.com/GQbSSyffv_YoXdbRbNdsUN9gp8W7Aug68F2dCtL6bzpX5A5HJDq7jc7qXkm04HG2DeEYPWR4y3zhp1Y=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "House"
+    ],
+    "title": "Шум старих квартир",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_mkfDFW6eCte9fGetZ1OW0p1_VSS_iWk_w"
   }
 ]

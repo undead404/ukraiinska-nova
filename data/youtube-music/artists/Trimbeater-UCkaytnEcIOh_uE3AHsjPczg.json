@@ -417,6 +417,10 @@
       {
         "time": "2026-02-22T05:14:48.666Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-12-01T05:12:43.799Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -1198,5 +1202,62 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_mxLp1uRoE5r_TuFRPxjlxgTk_bxTkCntI"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-01T05:12:43.800Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Trimbeater"
+    ],
+    "artistsPopularity": 1,
+    "imageUrl": "https://yt3.googleusercontent.com/ByFoThM0UFxOhOrI76VEnljqgOlR8aoHXmSFBo5GvrbIac-XU_7rH6EFdLMBJch9O1pfOl58Re3wTxI=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "Табунута Тиша",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_ktyC0_jqlUsbZaBplNPf5gMV7wuxdTcSk"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-01T05:12:43.800Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Trimbeater"
+    ],
+    "artistsPopularity": 1,
+    "imageUrl": "https://yt3.googleusercontent.com/V0hiKjwHsLWjwUrwkQ0bjihdFsUMffECJq5PvL3AfoAopokGIO2s8b9WNHUmXr9Yp03QfJq0Yp7icYQ=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "Колись",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_llnWoNi5gxgRQTJtA3e_xWgGWRQuLpLcw"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-01T05:12:43.800Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Trimbeater"
+    ],
+    "artistsPopularity": 1,
+    "imageUrl": "https://yt3.googleusercontent.com/WYhOy-lBKfwnbvIJ6c20NTbM1I1cBLeQxF8cZwby6oa6N5PlWwo-kh10OUvekipAA0YeQfT6xzNhsJje=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "What I Want",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_mIJ5lC-UOwnTGcmfvLywgY4JA0i48IXI0"
   }
 ]
