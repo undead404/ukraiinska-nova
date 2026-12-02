@@ -406,6 +406,10 @@
       {
         "time": "2026-10-21T22:50:37.186Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-12-02T22:08:23.869Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -547,6 +551,10 @@
       {
         "time": "2026-10-21T22:50:37.186Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-12-02T22:08:23.869Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -1538,6 +1546,10 @@
       {
         "time": "2026-10-21T22:50:37.186Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-12-02T22:08:23.869Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -2163,5 +2175,47 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_l0Fita9eh7gaZ6kUr5EMxI3bdHRSycj1k"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-02T22:08:23.870Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Yevhenii Dubovyk"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/nZT2linrwM0PY6BqvTpcRUmdVy5osJ8h99BseNn52L8Fw-r4RzuyFWO5elz0yjHmXa0u_0S4cToR6WZ32g=w544-h544-l90-rj",
+    "releaseDate": "2025",
+    "tags": [
+      "jazz"
+    ],
+    "title": "Vertigo (feat. Kyryllch, Dmytro Markov, Ivan Korniienko & Stanislav Diachenko)",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_m8kyGkozOJNm75Gv_Kikaq_ny_Q5aLhDs"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-02T22:08:23.870Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Yevhenii Dubovyk"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/HrNdMMeQdthA-0fhx-S18cdCvMtfpEGbE2AZOKhNTsj6p-ksMIxdRjoUfEOmBhaMdeGCiAw_jrJ_wDIH9g=w544-h544-l90-rj",
+    "releaseDate": "2023",
+    "tags": [
+      "jazz"
+    ],
+    "title": "Mr. Tritone (feat. Kyryllch, Ivan Korniienko & Stanislav Diachenko)",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_m8691tpUxf872iRuW32J6qbW_XDNdZK14"
   }
 ]
