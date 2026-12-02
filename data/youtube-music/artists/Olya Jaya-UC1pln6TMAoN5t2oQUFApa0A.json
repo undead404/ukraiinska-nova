@@ -245,5 +245,24 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_miEZNJdoJQ4TW-kJ5U2MZ1HJVSUqOdHaY"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-02T00:27:14.365Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Olya Jaya"
+    ],
+    "artistsPopularity": 2,
+    "imageUrl": "https://yt3.googleusercontent.com/Y0OPNOqHZ2fLRwsjf-V4Wd6ABxGb0mMyEeF3jpeXlb40926NdsOZYWZitZDCq8mS4GC23l2K_e-zFla1pQ=w544-h544-l90-rj",
+    "releaseDate": "2025",
+    "tags": [],
+    "title": "Я вдома (Remix)",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_nqrX13En0AiAm8XMuwsJ3kHcL_aETXBqo"
   }
 ]
