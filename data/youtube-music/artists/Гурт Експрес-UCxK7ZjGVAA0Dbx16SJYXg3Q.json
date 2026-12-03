@@ -2387,6 +2387,10 @@
       {
         "time": "2026-07-31T21:46:54.476Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-12-03T21:50:06.420Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -2645,5 +2649,26 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_mA9XSNJLK4J2SX8-zVSL-YOnmObzMC-1I"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-03T21:50:06.421Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Гурт Експрес"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/56wsQmOSwx-keMCcIS6ydKZRUZUqLASD1X6haIaavq9vWRqoxzEeVMjlWcALZWuX67gJHoTeZhZEWpY=w544-h544-l90-rj",
+    "releaseDate": "2006",
+    "tags": [
+      "pop"
+    ],
+    "title": "Українські застольні пісні, Ч. 3",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_mTgtg3gYNXbtm1JkV4Nf3ppw2lS4RDcUA"
   }
 ]
