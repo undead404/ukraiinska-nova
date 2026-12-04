@@ -137,6 +137,10 @@
       {
         "time": "2025-09-22T19:45:31.644Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-12-04T19:57:16.665Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -207,5 +211,24 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kogdjYWa-XN-zhVc7tQi0ja_4ebqcGJmw"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-04T19:57:16.665Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Zozulya"
+    ],
+    "artistsPopularity": 2,
+    "imageUrl": "https://yt3.googleusercontent.com/NwipRKz11nG0IJgtU9WPO8CtpXWuA4uu6T2Sbo-3ngXuUfcm2HOZO28Vc11N3PQJEsL0ITdjkaPoIWly=w544-h544-l90-rj",
+    "releaseDate": "2018",
+    "tags": [],
+    "title": "Чорне і біле",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_nZEmH5J96FhUFYuMFJUkHCmJkbrRw-Nm4"
   }
 ]

@@ -24,6 +24,10 @@
       {
         "time": "2026-03-30T19:08:06.785Z",
         "type": "LOST"
+      },
+      {
+        "time": "2026-12-04T19:54:45.897Z",
+        "type": "FOUND"
       }
     ],
     "artists": [
@@ -106,6 +110,10 @@
       {
         "time": "2026-03-30T19:08:06.785Z",
         "type": "LOST"
+      },
+      {
+        "time": "2026-12-04T19:54:45.897Z",
+        "type": "FOUND"
       }
     ],
     "artists": [
@@ -147,6 +155,10 @@
       {
         "time": "2026-03-30T19:08:06.785Z",
         "type": "LOST"
+      },
+      {
+        "time": "2026-12-04T19:54:45.897Z",
+        "type": "FOUND"
       }
     ],
     "artists": [
@@ -188,6 +200,10 @@
       {
         "time": "2026-03-30T19:08:06.785Z",
         "type": "LOST"
+      },
+      {
+        "time": "2026-12-04T19:54:45.897Z",
+        "type": "FOUND"
       }
     ],
     "artists": [
@@ -229,6 +245,10 @@
       {
         "time": "2026-03-30T19:08:06.785Z",
         "type": "LOST"
+      },
+      {
+        "time": "2026-12-04T19:54:45.897Z",
+        "type": "FOUND"
       }
     ],
     "artists": [
@@ -270,6 +290,10 @@
       {
         "time": "2026-03-30T19:08:06.785Z",
         "type": "LOST"
+      },
+      {
+        "time": "2026-12-04T19:54:45.897Z",
+        "type": "FOUND"
       }
     ],
     "artists": [
@@ -311,6 +335,10 @@
       {
         "time": "2026-03-30T19:08:06.785Z",
         "type": "LOST"
+      },
+      {
+        "time": "2026-12-04T19:54:45.897Z",
+        "type": "FOUND"
       }
     ],
     "artists": [
@@ -352,6 +380,10 @@
       {
         "time": "2026-03-30T19:08:06.785Z",
         "type": "LOST"
+      },
+      {
+        "time": "2026-12-04T19:54:45.897Z",
+        "type": "FOUND"
       }
     ],
     "artists": [
@@ -393,6 +425,10 @@
       {
         "time": "2026-03-30T19:08:06.785Z",
         "type": "LOST"
+      },
+      {
+        "time": "2026-12-04T19:54:45.897Z",
+        "type": "FOUND"
       }
     ],
     "artists": [
@@ -434,6 +470,10 @@
       {
         "time": "2026-03-30T19:08:06.785Z",
         "type": "LOST"
+      },
+      {
+        "time": "2026-12-04T19:54:45.897Z",
+        "type": "FOUND"
       }
     ],
     "artists": [
@@ -449,5 +489,26 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_nDME7Neq7Gjxl0hPMeOJOPADYaXC8Jjeo"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-04T19:54:45.898Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "044 ROSE"
+    ],
+    "artistsPopularity": 4,
+    "imageUrl": "https://yt3.googleusercontent.com/rrq9nJO__zMIhnqggdQZ8eDla-f2Vz9dItGDf0JTBsDlNnujmZ51ld_bxRu6ftDU4h9XA_atZjTYU1UK=w544-h544-l90-rj",
+    "releaseDate": "2018",
+    "tags": [
+      "rap"
+    ],
+    "title": "Baby",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_mnNs1Xv4hFZLdsEZJOyBw_BHmuCvs7enI"
   }
 ]
