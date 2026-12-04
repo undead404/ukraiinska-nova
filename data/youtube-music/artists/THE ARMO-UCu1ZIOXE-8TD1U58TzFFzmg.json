@@ -527,5 +527,26 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_mb1uZ13jkgL80K-nvdEPkQnBxElcz1ejw"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-04T11:20:27.638Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "THE ARMO"
+    ],
+    "artistsPopularity": 2,
+    "imageUrl": "https://yt3.googleusercontent.com/zYxVeKXoNxXxUzWEWRgwmTUFQkKWYY6NPUnQcqPOcPyQs482uT10iTLkMYC38pRh3CzUYxJlJD_GD6M=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "pop rock"
+    ],
+    "title": "ТОНУ",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_kR0UeNHh_B8acT8xhG9jptsd_Z8k80zxc"
   }
 ]
