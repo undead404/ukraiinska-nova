@@ -1376,5 +1376,47 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_mGjOu6bIeq-yK9AylLfElLr9yMya8UCFY"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-06T09:30:29.246Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "DOVI"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/c_XgRNwok8rkWiBnt1urKYdr465LCLKX9q7epAOy51dymqbAk9orz2e-haggt1CWRjH28sXhx2M_2kfG=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "dream pop"
+    ],
+    "title": "Доза кисню",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_km-VBmfxEc-9ZZKmdZXQD3RCU4RLLX0cA"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-06T09:30:29.246Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "DOVI"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/4NYGCrM3ZCv-o4-eaCN7778v90I3iuZ5tYv28kZ_LDMfMiZnSUOL-erPiY66JPygNeVZBqv2JtVJ48_k3A=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "dream pop"
+    ],
+    "title": "Осінь",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_naMM1exkIR_N9z-Mvj49b3DdNJxRK3UdQ"
   }
 ]

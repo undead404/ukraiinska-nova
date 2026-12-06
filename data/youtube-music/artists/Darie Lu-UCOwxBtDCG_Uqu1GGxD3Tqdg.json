@@ -292,5 +292,26 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_l80M82Wt2eQyUWZhei5q0fPoZHfUtvG54"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-06T09:30:15.539Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Darie Lu"
+    ],
+    "artistsPopularity": 2,
+    "imageUrl": "https://yt3.googleusercontent.com/PJIprYK6g6MMzXocrFPusaBNw0V5QsPlTIr5roxHRLCXJbHVW7ze_ufFSaYOZ79Cs1ngyue8SEoDy5FypA=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "indie pop"
+    ],
+    "title": "Моноліт",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_k7dKzUIUscIG4DAjdu7noZEYtkxp2TMZU"
   }
 ]

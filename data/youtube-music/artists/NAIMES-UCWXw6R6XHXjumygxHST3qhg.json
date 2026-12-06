@@ -498,5 +498,24 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_l21c6o5ONV6iXfeb2tIKSPB8t8YldU-jc"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-06T09:31:32.463Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "NAIMES"
+    ],
+    "artistsPopularity": 2,
+    "imageUrl": "https://yt3.googleusercontent.com/7KRGSu6Mp4t1LO80SfXONJn5s9UIN0CExKemOv4pjoVfc2CTP358ypSsK5NOg_qS-g6Mlb6qJGpJ6Iw=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "той самий",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_lO7xFGZQMaL0D4i7UBlKvHmmnBlWhqY10"
   }
 ]
