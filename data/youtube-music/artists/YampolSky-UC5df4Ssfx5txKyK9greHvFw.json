@@ -1076,5 +1076,43 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_mG0nyyxN-7yUv1J3xLCodBAVkZhggLsts"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-06T18:19:18.895Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "YampolSky"
+    ],
+    "artistsPopularity": 2,
+    "imageUrl": "https://yt3.googleusercontent.com/sdhlEFsBIK6aIIsN6kxom-T6fZLeUydNkCvM94uXTzdvNL6Er4UP34YgdwMrNm2RypbkQTsr1-S_dgFE=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "Like That",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_kK2nKBbThCqMwI9pOviW30ze9aUZyWMEI"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-06T18:19:18.895Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "YampolSky"
+    ],
+    "artistsPopularity": 2,
+    "imageUrl": "https://yt3.googleusercontent.com/x3bXmYWmwusZ9HgjxZRtpchx7kRCMZI9wlRmiG8Q5UPa6k2EnK5NG-x0wVFZKC2al_0Mf6nrJyNr0go=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "Hameritskyi Krai",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_lx_Zw6vppP_Glw4lTxxWaWB-R9Js5kzHc"
   }
 ]

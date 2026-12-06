@@ -195,6 +195,10 @@
       {
         "time": "2026-07-22T18:49:16.386Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-12-06T18:18:21.516Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -868,5 +872,26 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_k9786nUcm0QYaY-PevWETXbX4rXg9m3Ws"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-06T18:18:21.516Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Moann"
+    ],
+    "artistsPopularity": 2,
+    "imageUrl": "https://yt3.googleusercontent.com/J8DaUj23u025UFm0rrwhowyE7qJvlMvL241dglu9K-dJo5rjKNnXXEIBMQuxqvoakkhz-0WcKR0i4bVP=w544-h544-l90-rj",
+    "releaseDate": "2025",
+    "tags": [
+      "indie pop"
+    ],
+    "title": "те саме (feat. Гурт Дно)",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_nm4T6B8t17PmL5dLK64evGVaYY2BMwduk"
   }
 ]

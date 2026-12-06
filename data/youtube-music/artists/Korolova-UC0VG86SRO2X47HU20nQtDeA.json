@@ -2122,5 +2122,27 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_nOn3Vq5oIbCLyThEtsFzX2RNTEse1fWRI"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-06T18:18:07.900Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Korolova"
+    ],
+    "artistsPopularity": 4,
+    "imageUrl": "https://yt3.googleusercontent.com/oh-c9BOWzavU4C0qH7lPzMMO2S4RuDoY_MgJufcY50VBjzim4-hwlOUoeQJjHmCDCQl-BUqGA5dDoVXN=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "Melodic House",
+      "House"
+    ],
+    "title": "Paradise",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_n5K1BkYeKEDPzf4ehXbr5AT5gXzWrvNM0"
   }
 ]
