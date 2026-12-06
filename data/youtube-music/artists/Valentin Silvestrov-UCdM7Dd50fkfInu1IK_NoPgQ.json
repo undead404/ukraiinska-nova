@@ -460,5 +460,27 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_lUiXz4FMQFBkUPLlULwVDwN2L7VqfLY44"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-06T01:18:47.878Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Valentin Silvestrov"
+    ],
+    "artistsPopularity": 5,
+    "imageUrl": "https://yt3.googleusercontent.com/Rfh_YBCsG4w05uc_3_WBWcA_dWtvLBYO3mYcWFFZysfM75ocDJ3NJvNsQ91gTjQ6Y5o9i03RNxD9IaQw=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "contemporary classical",
+      "Classical"
+    ],
+    "title": "Classical Coffee",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_mdVW8GVP7bvV0ITf-uxD4PRYI4cX6mUr8"
   }
 ]
