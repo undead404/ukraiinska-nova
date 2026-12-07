@@ -370,6 +370,10 @@
       {
         "time": "2026-06-01T23:17:21.255Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-12-07T23:20:25.612Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -480,5 +484,24 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_lVPJKkeAzE2tsRvJySd0dxpiBjACFRSA0"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-07T23:20:25.612Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "DJ Chiff"
+    ],
+    "artistsPopularity": 2,
+    "imageUrl": "https://yt3.googleusercontent.com/iljHrfzkpYMBgsOR3ooR5uXcT8SPOoGpy94NY_U_31FqnXDvKJNYEzGFiJjVlHmkcaBzy-Dy52sylxrI=w544-h544-l90-rj",
+    "releaseDate": "2015",
+    "tags": [],
+    "title": "Twilight",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_mDWWms39vaaZOol6ZEOudo4f_m3YSeNSs"
   }
 ]

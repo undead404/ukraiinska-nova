@@ -191,6 +191,10 @@
       {
         "time": "2026-09-11T23:32:59.454Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-12-07T23:19:49.440Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -339,6 +343,10 @@
       {
         "time": "2026-09-11T23:32:59.454Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-12-07T23:19:49.440Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -510,5 +518,43 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_l8pY3zk17Yh-TX7k-LVpX-fWjZErzeS2I"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-07T23:19:49.441Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Steve G"
+    ],
+    "artistsPopularity": 2,
+    "imageUrl": "https://yt3.googleusercontent.com/DNPNUKeGuTmj5Dmp0YuqCnjoM-ivLsniSu1jdhHibhGG0Rhn0MjutC2t2ZTc-I8LJl-TmOrJPhjTbag4=w544-h544-l90-rj",
+    "releaseDate": "2022",
+    "tags": [],
+    "title": "Моє ім'я",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_lYNo7POaITfukUWS_76Myh5MPwwALiIAk"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-07T23:19:49.441Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Steve G"
+    ],
+    "artistsPopularity": 2,
+    "imageUrl": "https://yt3.googleusercontent.com/EE8pffWvkMz2RcaXiz_2pAAGowP0P1wgAnnN0Z-qhUsGsz__XeuJ7ZOul7M5qHtzXKgDogAKpg31T9U=w544-h544-l90-rj",
+    "releaseDate": "2022",
+    "tags": [],
+    "title": "Дим",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_neHDO29LMrN8Hst9HBYdQAg5K81u2flIw"
   }
 ]
