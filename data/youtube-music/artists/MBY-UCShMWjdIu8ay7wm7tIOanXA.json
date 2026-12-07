@@ -312,6 +312,10 @@
       {
         "time": "2026-05-09T00:08:26.236Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-12-07T00:42:34.887Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -672,6 +676,10 @@
       {
         "time": "2026-05-09T00:08:26.236Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-12-07T00:42:34.887Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -702,6 +710,10 @@
       {
         "time": "2026-05-09T00:08:26.236Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-12-07T00:42:34.887Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -800,5 +812,27 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_mS-BM8wB71nwMeQx-DH10hn4S0jYTvv4Q"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-07T00:42:34.888Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "MBY"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/LrnndEtBss2PagfpbbVntIXWuwKjeooadq1a1b_eIQZgKvzCOAUqmbJZ_LWC-SwKeyU0iUwVFkX3RiOUtQ=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "rap",
+      "electronic"
+    ],
+    "title": "Під дощем",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_nIXlHlZlUi6fl0d7fLo8nUCBWbEpUEhWI"
   }
 ]
