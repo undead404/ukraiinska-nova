@@ -737,5 +737,47 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_mNNDjRS_xK5ItmM4RnjOPCvis-FE9yf0U"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-09T06:11:18.851Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Alex Yarmak"
+    ],
+    "artistsPopularity": 4,
+    "imageUrl": "https://yt3.googleusercontent.com/cU4k-o4yEQaj_FFZ3zcHn7k4e2rB0QIL5Rjsr85sCR1k5P7jmd0I3oecgXPdtNNyv7IQ615h9YQo3dgq=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "metal"
+    ],
+    "title": "Death by Glamour",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_mf3qdnz-24BUWNr0IBJUU15gIFMHMbnP0"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-09T06:11:18.851Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Alex Yarmak"
+    ],
+    "artistsPopularity": 4,
+    "imageUrl": "https://yt3.googleusercontent.com/CJWtqhN0kPm3ChobCqi-2RDtynWTMNVovSsJJDl1pKBN4MkhU-pSgpXwxtHD46ve_3RokClz3FKeFmqT1Q=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "metal"
+    ],
+    "title": "Spear of Justice",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_nArPFP9ozo_neJDoODHxiDVhcK8FxKV24"
   }
 ]

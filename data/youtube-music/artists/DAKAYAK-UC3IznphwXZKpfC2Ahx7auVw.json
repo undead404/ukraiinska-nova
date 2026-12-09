@@ -370,5 +370,26 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_lht6ieLhUG7UK1VKnjrhi_tbjCo91bDHg"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-09T06:11:38.557Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "DAKAYAK"
+    ],
+    "artistsPopularity": 2,
+    "imageUrl": "https://yt3.googleusercontent.com/OeGV3EZIpWKsVdl3QBpmm1s6sBy-XnPqRVY7lI7-QORexT_gg4Culg90u46kKBwPd2B4jhUHOvs9NiU=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "rap"
+    ],
+    "title": "Хай Усе Мина",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_nGOO_eGiOrIw7Het15LNHyFlajcVjIBQs"
   }
 ]
