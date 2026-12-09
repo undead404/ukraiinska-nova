@@ -3016,6 +3016,10 @@
       {
         "time": "2026-06-25T21:20:44.046Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-12-09T21:48:24.675Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -7963,5 +7967,24 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_mEtRZq6mlfBOYQKSBylVSfAbQsY1Hn-T8"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-09T21:48:24.676Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Slyzexx"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/9DkzUS0frAwcmWOsxk7hjKXL4wUZ4IDZcCfHcY74JdkivBcjTiriHU7nIP8XI0-Gk-reLA3C2nX65f-n=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "Grime baby",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_nFCLc2q71M739KbF1O2SKYuXqkJbG9CbM"
   }
 ]
