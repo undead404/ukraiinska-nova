@@ -474,6 +474,10 @@
       {
         "time": "2026-05-27T10:10:36.928Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-12-10T10:52:45.729Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -544,5 +548,24 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_ngSkxN7YS32SRh2PqQq3m_e0dHJzUVcQQ"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-10T10:52:45.729Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Nickolas Ilnitskiy"
+    ],
+    "artistsPopularity": 1,
+    "imageUrl": "https://yt3.googleusercontent.com/6Rnq6z66Vq-k7JQPlQJG9AACEkliaCQ0C_iWUisfq-744kXIhITvsNG86o4WJAeNMtYmor_zgNMATWc=w544-h544-l90-rj",
+    "releaseDate": "2018",
+    "tags": [],
+    "title": "After The Darkness",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_mglc7n-1ucJIFgTO-PmN2LIWaGaZ2xLXs"
   }
 ]

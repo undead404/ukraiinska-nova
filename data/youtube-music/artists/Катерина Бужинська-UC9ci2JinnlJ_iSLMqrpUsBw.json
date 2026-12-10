@@ -1304,5 +1304,43 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_nvK9nd-yBe-6vPD89mgW8CKxRuXrPN4zE"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-10T10:50:18.372Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "KATERYNA BUZHYNSKA"
+    ],
+    "artistsPopularity": 1,
+    "imageUrl": "https://yt3.googleusercontent.com/fWocc3DoDm1U4YZ5s1lDrv8RjHQLgnUcW5Kq-3HukXYvrrsXjgDEYY6l8jbVtPX6DhLOpOThw8BmuyM=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "Сину",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_m7bz-NJvMJh6YAqQqZM8rFqGbn2oF5TMQ"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-10T10:50:18.372Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "KATERYNA BUZHYNSKA"
+    ],
+    "artistsPopularity": 1,
+    "imageUrl": "https://yt3.googleusercontent.com/PPNz-aMRolBDzWn-EAMxiJ3yJWmhtmpIF495SRoYyahyFQIUwyppp0rwFR2KfwOfcYbUYK_l0ABG1cuG=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "Зорепад",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_lLpxNX4K6bTXxLjGDLR1odre-1cXzxJwQ"
   }
 ]
