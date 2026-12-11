@@ -245,5 +245,24 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kMMxB0Plbq0sC7Bs5Ik8ulqAEH9n31cnU"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-11T04:50:16.134Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Vyshebaba"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/jWNUu8M2wh1L96auEEOQhx1Xe2HBtsDfqqmYVzJsGncTIBPDM721aVvPbbgyEp6A2AXqiaQ3uvrsmHA=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "марґіналії",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_nO5WGueXiVNiz4F8rsVCGMwNv_2Mn0-18"
   }
 ]

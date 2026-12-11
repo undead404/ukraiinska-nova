@@ -481,5 +481,26 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_lG122xcEPGkJtXY6tN_CWPkwLgVNe2rZU"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-11T04:47:35.183Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "ANKA"
+    ],
+    "artistsPopularity": 4,
+    "imageUrl": "https://yt3.googleusercontent.com/mZuNn779jvTLe7kNB6qP64Crv4JC88hKS2UjtdkzX6WWSOylIHQHLd7goe6-Au7d6QkCjE4NXRIqUm6RWw=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "electronic"
+    ],
+    "title": "Повний Jingle Bells",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_nddwKAusiRYsFpxMCetywUZC43Dl-GatE"
   }
 ]
