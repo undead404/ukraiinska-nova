@@ -607,5 +607,26 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_mTcD4kU3N_2W-TuAZ4Vi-ps3yUInvy0_k"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-12T12:02:27.692Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "SKOFKA"
+    ],
+    "artistsPopularity": 4,
+    "imageUrl": "https://yt3.googleusercontent.com/l9dLfCm9y4YY7JV-E-hE80LJ5AzVKudEIOtVjPzM-doNkfvuUivEB2lCpEkSMuSKUGOsalYyxs_zC7mMAg=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "rap"
+    ],
+    "title": "Кореша",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_mSOyR0iU3GwA4Js7MK0NhtL9ew0pE8knU"
   }
 ]
