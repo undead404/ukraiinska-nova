@@ -264,5 +264,43 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_m5grre2qT9DSG6lg9WlI-fV7PKuM4u2nA"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-13T20:25:15.608Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Damari"
+    ],
+    "artistsPopularity": 2,
+    "imageUrl": "https://yt3.googleusercontent.com/LtkC6_pz1GjD-dt1OF1kgXSu-Wv9QP3folFwhVwwINrpcnsRnKsuXgOkLdgtV_NOPsnNakEfyBOmFeym=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "BLOOD SUCKERS",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_noCnWKbvDsTa25S2i_eevkoGmLi_D5hj8"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-13T20:25:15.608Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Damari"
+    ],
+    "artistsPopularity": 2,
+    "imageUrl": "https://yt3.googleusercontent.com/qLIOyEmcFlaIJUI9fgDozR6B2tyeKJsHJ5jID6Obnp0widj0moIYVoDStDstsaR4ZSP81o3M3G03n_-IyA=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "Operation",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_m5O-siLdwQE-cuxQqUc9Pmv1gIADEs_Rk"
   }
 ]

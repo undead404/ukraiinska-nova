@@ -1848,5 +1848,24 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kbNX_rWfLRHHpd2t0QR3XWl4gkYPcarIo"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-13T20:27:13.346Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Yaroslav Tretiak"
+    ],
+    "artistsPopularity": 2,
+    "imageUrl": "https://yt3.googleusercontent.com/MqJVj6Kc0tshMk2AXPdY12WvoBat0Tr0JCnHvQS9Nv9b4ur3SuiVL2zFjfwCRKq0ZECDvEv7C8kaTJxX=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "Once",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_l9Iqf-gs4xQkYiDF_2AqA7GndAL6Nr3zo"
   }
 ]
