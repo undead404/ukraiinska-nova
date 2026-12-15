@@ -102,6 +102,10 @@
       {
         "time": "2026-06-04T07:12:42.624Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-12-15T07:06:25.578Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -132,6 +136,10 @@
       {
         "time": "2026-06-04T07:12:42.624Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-12-15T07:06:25.578Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -162,6 +170,10 @@
       {
         "time": "2026-06-04T07:12:42.624Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-12-15T07:06:25.578Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -192,6 +204,10 @@
       {
         "time": "2026-06-04T07:12:42.624Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-12-15T07:06:25.578Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -222,6 +238,10 @@
       {
         "time": "2026-06-04T07:12:42.624Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-12-15T07:06:25.578Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -252,6 +272,10 @@
       {
         "time": "2026-06-04T07:12:42.624Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-12-15T07:06:25.578Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -282,6 +306,10 @@
       {
         "time": "2026-06-04T07:12:42.624Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-12-15T07:06:25.578Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -402,6 +430,10 @@
       {
         "time": "2026-06-04T07:12:42.624Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-12-15T07:06:25.578Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -439,5 +471,173 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_lHJ7bqKH6bmOAqtm_6kPACAqIQ0XKzWmg"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-15T07:06:25.578Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Тартак"
+    ],
+    "artistsPopularity": 4,
+    "imageUrl": "https://yt3.googleusercontent.com/-NnbCAPvxyrNTloYjBU3HIZcNkuOKp6LKdXNEEzpQmcE0oQhpmgM7aSDApO-Nbo6H0EZX_aiNrZEy2EK=w544-h544-l90-rj",
+    "releaseDate": "2017",
+    "tags": [
+      "rapcore"
+    ],
+    "title": "Система нервів",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_kfzm100H9lIEkHVO_OV7TuJxBtkW7MDWs"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-15T07:06:25.578Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Тартак"
+    ],
+    "artistsPopularity": 4,
+    "imageUrl": "https://yt3.googleusercontent.com/_Vs9eafPbbiJKnf13aV2tKOy98o0tWwDes_TiQdavUkctlbiqZFdYNSErUvMCl7Qky5cTQqreoDpDwB8=w544-h544-l90-rj",
+    "releaseDate": "2017",
+    "tags": [
+      "rapcore"
+    ],
+    "title": "Музичний лист щастя",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_nICXs6J9w5O6Cc386G4-cUhqdwowYtOFE"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-15T07:06:25.578Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Тартак"
+    ],
+    "artistsPopularity": 4,
+    "imageUrl": "https://yt3.googleusercontent.com/wR0pC1zIGpXYUz2k1j0ZpraCI8DWmzfxqQsi8dvVYt3ni4v2wwse1C9a8bnXi0Jcl37tAMw5WRJENU5B=w544-h544-l90-rj",
+    "releaseDate": "2017",
+    "tags": [
+      "rapcore"
+    ],
+    "title": "Демографічний вибух",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_nCwVAhMfJ8CojuPly_PqoLD6FvYVDXlr0"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-15T07:06:25.578Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Тартак"
+    ],
+    "artistsPopularity": 4,
+    "imageUrl": "https://yt3.googleusercontent.com/IiBs0ufpQ143eIOtc6oBeCPAsVfInWUC_tUDhLOczLPn-JDOAetmmGcd-rXZ_IqzADcFSEwp2XPxqkQbCg=w544-h544-l90-rj",
+    "releaseDate": "2017",
+    "tags": [
+      "rapcore"
+    ],
+    "title": "Сльози та соплі",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_mc2KEPXQgi9ZOFfsWP9ZyNV3NTK2uzSL0"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-15T07:06:25.578Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Тартак"
+    ],
+    "artistsPopularity": 4,
+    "imageUrl": "https://yt3.googleusercontent.com/zt1Kl5ZcksjaHZCu3rUq6_WbB-y3oPKKTp7TVPiB1_TH5LuAJazWySzViYlhIVSJvIkVlLy9-mSNUWEX=w544-h544-l90-rj",
+    "releaseDate": "2017",
+    "tags": [
+      "rapcore"
+    ],
+    "title": "Гуляйгород",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_kojgax7wcna1NqCETS-CXEZAaKx0rH304"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-15T07:06:25.578Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Тартак"
+    ],
+    "artistsPopularity": 4,
+    "imageUrl": "https://yt3.googleusercontent.com/ID_l7_r9yEVWVG0BCwNNq-AzrXMuV1xcIfqYKqBKeRRa15MSrtuc0ZUNXvDrEP3LWwmHCXRbJN5w7K0z=w544-h544-l90-rj",
+    "releaseDate": "2017",
+    "tags": [
+      "rapcore"
+    ],
+    "title": "Опір матеріалів",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_n8GAqq92nB152ii5bB8KOufbneTmRinRk"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-15T07:06:25.578Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Тартак"
+    ],
+    "artistsPopularity": 4,
+    "imageUrl": "https://yt3.googleusercontent.com/4n1dEvQJ3nkb_LomnKPWoFxJL_Xet7THgwdd1j3ziJLNzSG_FWsEVxDtO3sTGhHsvXcmfqqM4KqFiTsj=w544-h544-l90-rj",
+    "releaseDate": "2016",
+    "tags": [
+      "rapcore"
+    ],
+    "title": "Сімка",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_nG_MV8S4pmaomn05nNsY5UEkxISVZetow"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-15T07:06:25.578Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Тартак"
+    ],
+    "artistsPopularity": 4,
+    "imageUrl": "https://yt3.googleusercontent.com/DTHHeX2gtU28vZTgUP3_we8wLtJ536Nl5yhODwuiQBdwxk92wxRz43P3sHKzjNhB8Cef2DpmzxGGuB47=w544-h544-l90-rj",
+    "releaseDate": "2006",
+    "tags": [
+      "rapcore"
+    ],
+    "title": "Ukraino, zabyvai!",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_mDeP6guRek8EmXFgcdnzB2JmDpAmYEWBc"
   }
 ]

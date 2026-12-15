@@ -611,5 +611,24 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_mZ2-X4atJ_OcVXPVw4sxp4gdY6LIkGVFA"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-15T07:08:34.360Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "SUROV"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/zSJ-TZobYWVNHmvsrasEBIdHixVh6n9TzN0TorTkLXAGQGD1aqSefzaRpNWkgWbMlJmVMhp1J2EX_1ggkQ=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "Золото",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_lGobuCJeBl6GG4c5NehKAmPTnJHatGcV0"
   }
 ]

@@ -1419,5 +1419,26 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kVwPLkqd6D_jWezpDzJ944ucQxvjww3PA"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-15T07:06:42.383Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Фрай"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/_YE-UHvEnOd_w6gV6g2zVyriY5XZRmOWueGjNeroZ19qiJBsl_SXPIMgR2ZS8The5Rw_h25Dt0GkRy8=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "blues"
+    ],
+    "title": "Самурай",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_mJODHhx47S7h1gjGlz4u7gcTVsaj-1vls"
   }
 ]

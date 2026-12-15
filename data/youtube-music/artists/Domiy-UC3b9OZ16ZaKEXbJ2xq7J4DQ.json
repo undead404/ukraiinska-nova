@@ -1172,5 +1172,26 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_mlo7mts5gFyascyHI_Dvq_o0Eqo-GCbIU"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-15T07:07:33.268Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Domiy"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/42mUipgqAr7A28CzMOZftiHWlZZV-z6FLC3M_aatTw8yltBzGT9lKCXIi-sSvwm6oMnZTjyQqtbGEt1RbQ=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "pop"
+    ],
+    "title": "Поки ми тут",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_k9pt-dmTfRyebdRTZ9QAQqhYLw5Ng11uY"
   }
 ]
