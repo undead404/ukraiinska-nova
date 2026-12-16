@@ -240,5 +240,27 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_lbhXXqcRDHOsEWLGJgECZJ00lBOhiGw1I"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-16T14:56:17.796Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "KUGATESSA"
+    ],
+    "artistsPopularity": 2,
+    "imageUrl": "https://yt3.googleusercontent.com/tjSPAWirYvHkbBkIXDZo3GW-UouSHgz9bCKPZK-RJXG_w0XpHxkMX8jgTwdtCiajVlAQGdJydQmIp6s3=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "pop",
+      "indie pop"
+    ],
+    "title": "FemcelCore",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_nKmc5pFqBmM-zbqx3Ud-4OonT_ZRi1-80"
   }
 ]

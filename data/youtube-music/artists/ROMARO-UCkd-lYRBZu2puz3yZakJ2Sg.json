@@ -1408,6 +1408,10 @@
       {
         "time": "2026-09-02T14:45:52.704Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-12-16T14:57:05.315Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -2158,5 +2162,27 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_nCEQYdCKMz_HhV7iPtKsT0o_k-NsEW6TQ"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-16T14:57:05.316Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "ROMARO"
+    ],
+    "artistsPopularity": 2,
+    "imageUrl": "https://yt3.googleusercontent.com/cRPoBxZKN1kGAs6kdXcqalYBRbfY2ltHhUKgBXB2Gh8Ve1PXponfYG5vJnPee0zB8fsYyLRdtqogHD1C=w544-h544-l90-rj",
+    "releaseDate": "2020",
+    "tags": [
+      "Hip-Hop",
+      "pop rap"
+    ],
+    "title": "Шанель шанс",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_lLYmXC8DlKXJnR23VkgPitHZuA70EmHaI"
   }
 ]
