@@ -607,5 +607,24 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kQvgx247yAcyO_yV2wTVW0a3Kh6do9nPE"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-16T03:13:23.186Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "ОЧІ В ОЧІ"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/P_iBMSGBwDP7OzRe4ZiOf2-tmHxsFW1uR2a-o_97C_5--0pqdz4pXDV8SWps02v4VBhTVUvEvyyLDZU=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "Як ти без мене жив",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_kXRMkr8tQI1wmIKm_hOM1d10oQSiMPLro"
   }
 ]

@@ -147,6 +147,10 @@
       {
         "time": "2026-04-19T03:58:09.942Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-12-16T03:15:56.748Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -255,6 +259,10 @@
       {
         "time": "2026-04-19T03:58:09.942Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-12-16T03:15:56.748Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -295,5 +303,24 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kokyEkLzZ7KxAsy-T5VVmRF3e5VMV-xJA"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-16T03:15:56.748Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "The Faino"
+    ],
+    "artistsPopularity": 2,
+    "imageUrl": "https://yt3.googleusercontent.com/X6FRwEPWTs1uy33_kHe-sMcR2fDbda5f9HG3lh_jw3-2tNp71p2m5-df7PDo5-dYcH14ePm477XvhsC2zw=w544-h544-l90-rj",
+    "releaseDate": "2018",
+    "tags": [],
+    "title": "Добрий ранок, Україно (The Faino Remix)",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_nOFyrIoiFaNO-l0wtcj--P15cVZDVwMpg"
   }
 ]

@@ -447,5 +447,26 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_lmDVRsCwzV6fLDysaQA2V9pps8oN0Mh_Q"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-16T03:14:59.925Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "OSTY"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/UVFJ6tsxQ1aHuofbnbDwphwJ4Q4AvFApldNM7ceeudYDAq4rLBWrXDCHivXwmTWVEJagVlszJfuy86qJ=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "pop"
+    ],
+    "title": "Знайду",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_nLaYlddmpsF4P0n_yUr56mhpGkA4rb5y8"
   }
 ]

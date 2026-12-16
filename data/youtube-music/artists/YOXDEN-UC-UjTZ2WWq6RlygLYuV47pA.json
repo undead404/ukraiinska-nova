@@ -282,6 +282,10 @@
       {
         "time": "2025-12-26T03:17:37.961Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-12-16T03:16:15.918Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -462,6 +466,10 @@
       {
         "time": "2025-12-26T03:17:37.961Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-12-16T03:16:15.918Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -552,6 +560,10 @@
       {
         "time": "2025-12-26T03:17:37.961Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-12-16T03:16:15.918Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -582,6 +594,10 @@
       {
         "time": "2025-12-26T03:17:37.961Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-12-16T03:16:15.918Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -1876,5 +1892,27 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_lN313U2ylci9T3D97JdT7P736QjQzhuJ4"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-16T03:16:15.918Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "YOXDEN"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/6tRTjvJ-uHVf_FhfvbbaqU3YtED9al6svHq06cUvR15ry4CWfLVZQHG3FYp1VYW_1qvyWWlEAEmmfWg=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "dance",
+      "electronic"
+    ],
+    "title": "ХОЛОДНИЙ ГРУДЕНЬ",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_n1gvMsGuw_MXSxw4AaPLRNHDFpDrt--lg"
   }
 ]

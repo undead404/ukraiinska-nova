@@ -325,5 +325,43 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_mDlfYRuJNrTpwEtavjlMFchV32dMP6PB8"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-16T03:14:15.294Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "GLOVA"
+    ],
+    "artistsPopularity": 2,
+    "imageUrl": "https://yt3.googleusercontent.com/dkaCKH4_bApwMWC60k0pDaUH1S9io-6ajul6uNWedZA26DV6HLOgGsPTWNBdFkEtnuWkabBBKYWUud431w=w544-h544-l90-rj",
+    "releaseDate": "2023",
+    "tags": [],
+    "title": "Щедрик",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_kSTzvJ7n3E3E-iw8c3L0VkJ5aTcAxPJnE"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-16T03:14:15.294Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "GLOVA"
+    ],
+    "artistsPopularity": 2,
+    "imageUrl": "https://yt3.googleusercontent.com/ESb_CTR9pXQCXVeOdskMLhfWps3Nk3SeQ0G4nN_4LaVJ0StruOWN6ehSIwwdbxelxCT9cKBAkIeUsBw1=w544-h544-l90-rj",
+    "releaseDate": "2022",
+    "tags": [],
+    "title": "ВСТАВАЙ КРАЇНО",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_kNFjiY2MUIa3fY5IvGq0EDEpUonYK-Ds0"
   }
 ]

@@ -283,5 +283,24 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kAqtBLRnEywnkuuQ3AIqETLTVid1e6kUo"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-16T03:15:22.184Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "REZUS"
+    ],
+    "artistsPopularity": 1,
+    "imageUrl": "https://yt3.googleusercontent.com/3SyCEmPEGdyXTkzzKNPwau5TI2OK9y4ogda6sCSdi_7QEfkd_owBv41HKjqC5vkR0WKy8KgxSY_H4k6R2w=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "Free Your Mind",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_lISfGWEc6_lR4Yai_0d21lZQt-nmppjns"
   }
 ]
