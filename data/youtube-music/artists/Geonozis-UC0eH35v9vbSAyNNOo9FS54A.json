@@ -510,6 +510,10 @@
       {
         "time": "2026-05-04T10:29:32.677Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-12-17T10:37:27.205Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -656,5 +660,24 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_lUcu_N1Gvr-6B7F7JoIl7VcO59q07KFdQ"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-17T10:37:27.205Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Geonozis"
+    ],
+    "artistsPopularity": 2,
+    "imageUrl": "https://yt3.googleusercontent.com/33aX-GIsIL6YBD3Xls5fxpsBM1q3nBmXh52_hIn2zOOf4X_kTgS88Yz09F8uVQ5Pb6WpNiWEsoF4SNCa=w544-h544-l90-rj",
+    "releaseDate": "2021",
+    "tags": [],
+    "title": "Пташка (Geonozis Remix)",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_n_-4xEkY61fs7bFo-2ITbapc3lmVtCF6A"
   }
 ]
