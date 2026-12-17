@@ -1991,5 +1991,26 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_lRQMxPSDOFE0uT4fvA6a0akU9DbI-DHSY"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-17T21:32:07.478Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "BaWN"
+    ],
+    "artistsPopularity": 4,
+    "imageUrl": "https://yt3.googleusercontent.com/wcRjVoWCw4JPZcOZ4DFARew2CWNcak427pfxA60Hw5h5TDpxOnR_ON_Sh2f57ygDxGvWyQ6fUgvyAWI9=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "post-punk"
+    ],
+    "title": "Смола",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_k60uWSAUy0WMN0BBCQN37CVdtG7Zjhey0"
   }
 ]

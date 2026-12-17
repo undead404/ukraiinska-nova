@@ -805,5 +805,24 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_lmnZirbTbyoFP_GOFkBiGsjr365LES56c"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-17T21:32:42.238Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Jzelle"
+    ],
+    "artistsPopularity": 1,
+    "imageUrl": "https://yt3.googleusercontent.com/Z-94Z2SclHoZIYJTdTmQfVhrfP2D6Xg5vPZHKQ3DBX6DFvgXtwJzzHyg4C6mA_w22_9BZx9CnKPOvfY=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "Доросла",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_kEwwzuVQNUPSPflV9z_zvVvYrDWedRb_M"
   }
 ]
