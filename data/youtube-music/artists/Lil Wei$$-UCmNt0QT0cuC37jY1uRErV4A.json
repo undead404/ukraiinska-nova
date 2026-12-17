@@ -314,5 +314,24 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_lU92h2gcEzimORdkMIeI3vF0WoM8px_yY"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-17T16:59:04.057Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Lil Wei$$"
+    ],
+    "artistsPopularity": 1,
+    "imageUrl": "https://yt3.googleusercontent.com/XuGnKtlLAwmZ_5Qfd9VXEPfnb7Fwvh03CU5B5YPm_mfTvddFJnqz0SEz-Ud_3w0mZlpGj__7X0fXYZk=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "ТАЙНА",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_nqJ2DR41mHLSP-oMQhNiQOw8k8lzSI5l0"
   }
 ]

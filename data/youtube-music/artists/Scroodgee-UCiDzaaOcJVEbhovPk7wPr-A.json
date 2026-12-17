@@ -1266,5 +1266,27 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_nYCm6pVYKr3SMD8z4a0vweIizP_vaxA78"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-17T16:59:54.269Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Скруджи"
+    ],
+    "artistsPopularity": 4,
+    "imageUrl": "https://yt3.googleusercontent.com/Dks8mmyGhMqnU9C125YBtgfwdolfVUYnIL7H1BL7UT_DHG_3l9s2MQriDyIGUJ4QWh2AznhE_sMA2ze1=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "Hip-Hop",
+      "rap"
+    ],
+    "title": "Бомбить",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_nNKG9lg4VBFpUfsLT1bx_6AtKEI9e1MVg"
   }
 ]

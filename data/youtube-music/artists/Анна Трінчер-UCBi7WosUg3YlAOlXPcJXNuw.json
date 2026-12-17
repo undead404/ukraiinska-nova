@@ -1911,5 +1911,26 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kbStGlcEgMVmJgNaq9eq1hGOR_Wi8Huio"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-17T16:57:28.929Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Анна Трінчер"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/gA_ZEbuY_IRXGdh2XtGw2wDJDQrkyVWidDxZvK7nhkcUky8jFDE9udmQ9hmP_OIET-vNtCIDcbhuyoM=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "pop"
+    ],
+    "title": "В бокалі Асті",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_k4mBLq5zYWzAX5b2XMi4HMn-YG8Ukmhyw"
   }
 ]

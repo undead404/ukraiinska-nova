@@ -1052,5 +1052,24 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_k3jeVHnkrxum_8t0eQoWteT8Mq8v9wnhY"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-17T16:58:44.288Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Julik"
+    ],
+    "artistsPopularity": 2,
+    "imageUrl": "https://yt3.googleusercontent.com/wNHuZsWpar341brD8_KNN8FFJsM5mWlSt-ydHs0O247IGR_KHhNhw828LhHBq3yEJmJQtFrD_ayKapoP=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "Зі святом",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_n1f4HR1Lj5KJOfFrn2FfwBHwRURycjX9E"
   }
 ]
