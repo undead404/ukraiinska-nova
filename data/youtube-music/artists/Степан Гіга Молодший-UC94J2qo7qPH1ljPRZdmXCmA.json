@@ -269,6 +269,10 @@
       {
         "time": "2026-09-11T23:32:59.454Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-12-18T23:07:07.323Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -382,6 +386,10 @@
       {
         "time": "2026-09-11T23:32:59.454Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-12-18T23:07:07.323Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -556,5 +564,43 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_neHDO29LMrN8Hst9HBYdQAg5K81u2flIw"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-18T23:07:07.323Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Steve G"
+    ],
+    "artistsPopularity": 2,
+    "imageUrl": "https://yt3.googleusercontent.com/hBelUMi8BhqkXlisN-pwmKQS5CsJAjlmTpCj2TWAuQ3G1kLm3gIXEgxxke-w5DpEJWxZdm9S8OaqYbCcfA=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "Смереки осені не знають",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_mqPZPRmK0HttYjNN1o9Vm9ECnwEp4Sc64"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-18T23:07:07.323Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Steve G"
+    ],
+    "artistsPopularity": 2,
+    "imageUrl": "https://yt3.googleusercontent.com/ygdrdG4RhA2fGbOByPi25cREzHjLjbgpkwtjRrGj1-YTVyf3SfaM4vG_3BNgrYlxG4AJJVIQI7l9vPIn=w544-h544-l90-rj",
+    "releaseDate": "2022",
+    "tags": [],
+    "title": "Біла вуаль",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_nP4kJ4kHZHQEWOy-8IxF2qrsbaNKaox4I"
   }
 ]
