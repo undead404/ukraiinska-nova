@@ -927,5 +927,24 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_ni6kVJu8COUVkukDtPRVKzJppgf5y9Fg0"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-18T19:19:40.672Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Victoria Niro"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/bIxV4Y-nKCiFInZtGwPZQn9tSUJYk7OJsY03e6kK1ZFweioP051QKq8Owif0E9VFhmH7IJ4AqK3i9pdG=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "Гроші",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_kZz14QPRe5C9PjUjJvN_hJETLaFTLUIVc"
   }
 ]
