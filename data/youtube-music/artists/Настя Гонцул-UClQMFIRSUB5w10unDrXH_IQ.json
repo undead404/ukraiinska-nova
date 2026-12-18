@@ -415,5 +415,47 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_k8xePgZrL5Mhz0rj3X6yFy6lQ7d9SA39w"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-18T01:01:17.764Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Настя Гонцул"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/Vjl5uS3Nw3AMxOolMWdYYC2J6EzOI3vj148r3n8VDi8JgwthpUzxFu2rdtiNrVKq4zqGTL6lfteymcTHIQ=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "indie pop"
+    ],
+    "title": "заарештуй моє серце",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_lDCBF_Pah25aLsfX9dDTg8KDSmJZ4jvbU"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-18T01:01:17.764Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Настя Гонцул"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/HKncLgTEWhXnyYqGHE9HCcJmfdjmdvvE5vkYcUbkPbMFMQ-LcwPIubq9q3CAwYKk74YttsL42BzuhyfyvA=w544-h544-l90-rj",
+    "releaseDate": "2023",
+    "tags": [
+      "indie pop"
+    ],
+    "title": "двадцять два",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_nQ5Eh1QgoC96Ajc0cMrppFpwT1UlVxJVA"
   }
 ]
