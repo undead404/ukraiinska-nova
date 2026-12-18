@@ -207,5 +207,24 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kICRncBE_-M96hE6WYrDNQ1YiqEhbB0So"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-18T14:26:07.321Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Bazhana"
+    ],
+    "artistsPopularity": 1,
+    "imageUrl": "https://yt3.googleusercontent.com/l4_gU62Rzgm2y6CAp_wT39BKBMrqeRwOAU-3i65i7IL65QCbFZePhNyRo4wkqW2v47kFaNH2ghsgLCS7=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "Краматорськ",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_lwrATHpPzwwayA4HP-Bk0Fw44kfz2SNmI"
   }
 ]
