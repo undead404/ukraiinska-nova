@@ -438,5 +438,26 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kjtVlnW9SAIkFhpxDjYCoKH5UE-yG1O6Q"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-19T22:35:03.996Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Do Sliz"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/vAfvpasSkyWZVH7EGk7gGLFsKwph45X8rtQoDlH5H_x3GfLbVLiQlSRN9E0ApZiCZ3sZmhG7DX_mPybO=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "indie pop"
+    ],
+    "title": "Середина квітня",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_mLe3yRnBccIZESIzFK0PZriY7XSpXcNbg"
   }
 ]
