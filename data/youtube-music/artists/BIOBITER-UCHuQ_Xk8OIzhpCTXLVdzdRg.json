@@ -388,6 +388,10 @@
       {
         "time": "2026-11-19T02:50:37.179Z",
         "type": "LOST"
+      },
+      {
+        "time": "2026-12-19T02:43:09.418Z",
+        "type": "FOUND"
       }
     ],
     "artists": [
@@ -419,6 +423,10 @@
       {
         "time": "2026-11-19T02:50:37.179Z",
         "type": "LOST"
+      },
+      {
+        "time": "2026-12-19T02:43:09.418Z",
+        "type": "FOUND"
       }
     ],
     "artists": [
@@ -450,6 +458,10 @@
       {
         "time": "2026-11-19T02:50:37.179Z",
         "type": "LOST"
+      },
+      {
+        "time": "2026-12-19T02:43:09.418Z",
+        "type": "FOUND"
       }
     ],
     "artists": [
@@ -481,6 +493,10 @@
       {
         "time": "2026-11-19T02:50:37.179Z",
         "type": "LOST"
+      },
+      {
+        "time": "2026-12-19T02:43:09.418Z",
+        "type": "FOUND"
       }
     ],
     "artists": [
@@ -512,6 +528,10 @@
       {
         "time": "2026-11-19T02:50:37.179Z",
         "type": "LOST"
+      },
+      {
+        "time": "2026-12-19T02:43:09.418Z",
+        "type": "FOUND"
       }
     ],
     "artists": [
@@ -543,6 +563,10 @@
       {
         "time": "2026-11-19T02:50:37.179Z",
         "type": "LOST"
+      },
+      {
+        "time": "2026-12-19T02:43:09.418Z",
+        "type": "FOUND"
       }
     ],
     "artists": [
@@ -574,6 +598,10 @@
       {
         "time": "2026-11-19T02:50:37.179Z",
         "type": "LOST"
+      },
+      {
+        "time": "2026-12-19T02:43:09.418Z",
+        "type": "FOUND"
       }
     ],
     "artists": [
@@ -605,6 +633,10 @@
       {
         "time": "2026-11-19T02:50:37.179Z",
         "type": "LOST"
+      },
+      {
+        "time": "2026-12-19T02:43:09.418Z",
+        "type": "FOUND"
       }
     ],
     "artists": [
@@ -636,6 +668,10 @@
       {
         "time": "2026-11-19T02:50:37.179Z",
         "type": "LOST"
+      },
+      {
+        "time": "2026-12-19T02:43:09.418Z",
+        "type": "FOUND"
       }
     ],
     "artists": [
@@ -667,6 +703,10 @@
       {
         "time": "2026-11-19T02:50:37.179Z",
         "type": "LOST"
+      },
+      {
+        "time": "2026-12-19T02:43:09.418Z",
+        "type": "FOUND"
       }
     ],
     "artists": [
@@ -680,5 +720,24 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kH_IXq1PcUhD-CpWBdtqzbv3OOHX0u_QA"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-19T02:43:09.418Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "BIOBITER"
+    ],
+    "artistsPopularity": 1,
+    "imageUrl": "https://yt3.googleusercontent.com/2OsX_ba3KuDeRONz4wqfmkTsS5Zz2uPIwCYLdZr0V4OezOoH-PFNaLdT-zqvD2FnumcnRC6cbkHGakAu=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "В ніч на Новий рік",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_kuazurGgv7sGvTHrdeZvmxIMPw3ZitvTs"
   }
 ]

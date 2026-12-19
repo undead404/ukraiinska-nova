@@ -392,5 +392,26 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_m5j7yLpeH3lRPTaSNHstEDLSDrmO7R5cE"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-19T02:43:54.402Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "hurtom"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/mEMvCPqX1n_0k2VAEETLgvrkUa7gL-M_Rfgh4FYeCvav_xzA7KFxWDyCmAmvmH4-OmG4zoOkwHuxUnh6=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "rock"
+    ],
+    "title": "Лілії",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_nVBi_AEl0ZDb3Art3m7hSDHdg1dM3_V1w"
   }
 ]

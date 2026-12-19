@@ -426,5 +426,26 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kWwJRbX6ZvD0Z4Ec8HuaEsXCGy4ARr6vk"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-19T02:44:48.667Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "qBuy"
+    ],
+    "artistsPopularity": 2,
+    "imageUrl": "https://yt3.googleusercontent.com/H9jCBFjalSIKlEpb6HCZjhKBj-qUSyK-292bAudErccfI0iK3EDkD8z2TO5uO5Qz_2CUp56UaW0hDbbl=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "rap"
+    ],
+    "title": "крутиться планета",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_nXCctOzliQPZhdV226pLRDMEr7HyjeGck"
   }
 ]

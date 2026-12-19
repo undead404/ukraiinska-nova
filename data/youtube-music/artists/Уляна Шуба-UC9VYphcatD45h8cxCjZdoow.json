@@ -2334,5 +2334,24 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kA3eeLxEMgWEu73V4D6j7YNMaDtdIA1r8"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-19T02:42:48.709Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Уляна Шуба"
+    ],
+    "artistsPopularity": 2,
+    "imageUrl": "https://yt3.googleusercontent.com/haoBcSUYG71lzNu6Qxwyuoi3rMWqkw9TEkJkhuj5t6V2UKKzZ1cgkQI0kakXEfE9AVB6im-iCKHRHR10=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "YABAI",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_mRwVFdYPG36ECsdE6KmngfG3RJKYxZnT4"
   }
 ]

@@ -1347,5 +1347,24 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_km1_rmNHc39atXj6ojHL9lvc2fAsKIGpo"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-19T02:44:43.565Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Qatoshi"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/JWU9qyES487a6rTRtb8xU1POMn59DOY-tS3n22kLWW53pAgGiNIJvaO75TqGO30duVvOeWCXvnVbjOXm=w544-h544-l90-rj",
+    "releaseDate": "2021",
+    "tags": [],
+    "title": "Номинал",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_kaJab4UvNIbKbYabbq9IP507B6-3J7T9w"
   }
 ]
