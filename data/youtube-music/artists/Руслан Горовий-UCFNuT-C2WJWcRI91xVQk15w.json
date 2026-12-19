@@ -446,5 +446,26 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_mmDt3x6p1w4C9PtsRwG67YUsgenw_0W-g"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-19T18:55:12.136Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Руслан Горовий"
+    ],
+    "artistsPopularity": 1,
+    "imageUrl": "https://yt3.googleusercontent.com/sz3i6vc4CkK8J0S6rHVnJO9zablrZVkK5cf9hIbS0kNnwcyP2YNFi7DTwMa3fZ6EUMrdGia2v6s2xbhT=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "neofolk"
+    ],
+    "title": "Східняк",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_lwJrkW9BZFO75jt6kp3T_ONhtJ3t_CDo0"
   }
 ]

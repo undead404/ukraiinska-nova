@@ -893,5 +893,26 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_nm4T6B8t17PmL5dLK64evGVaYY2BMwduk"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-19T18:56:21.587Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Moann"
+    ],
+    "artistsPopularity": 2,
+    "imageUrl": "https://yt3.googleusercontent.com/yFqTB1C0LahNCxDKGa1RZSCbLeqBXZ8AEyLlSIz2cn1oaJwF-ncUj5O4pggzCaSqNL6m55ZKIWsHtPI=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "indie pop"
+    ],
+    "title": "там",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_ndv-UjctGfQ_tgb_QVS4VXBDNILggPmAM"
   }
 ]
