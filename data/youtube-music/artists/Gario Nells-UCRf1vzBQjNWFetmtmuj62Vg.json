@@ -749,5 +749,43 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_lb-s4lL-99ta0fxESjbr3lco8Q-XSjG7A"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-19T08:41:28.293Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Gario Nells"
+    ],
+    "artistsPopularity": 0,
+    "imageUrl": "https://yt3.googleusercontent.com/6tRTjvJ-uHVf_FhfvbbaqU3YtED9al6svHq06cUvR15ry4CWfLVZQHG3FYp1VYW_1qvyWWlEAEmmfWg=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "ХОЛОДНИЙ ГРУДЕНЬ",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_n1gvMsGuw_MXSxw4AaPLRNHDFpDrt--lg"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-19T08:41:28.293Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Gario Nells"
+    ],
+    "artistsPopularity": 0,
+    "imageUrl": "https://yt3.googleusercontent.com/z1VErGJg0uTIKUDhQEEGVFc7wACxNHu4LiGqQ7ACPdR-t0e0D4BpU7P5d-gun6d6FTHDipspounEmBM=w544-h544-l90-rj",
+    "releaseDate": "2023",
+    "tags": [],
+    "title": "The Last Race",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_m55WtgIiixAui0T-SgObsxCklRUl9PKFM"
   }
 ]
