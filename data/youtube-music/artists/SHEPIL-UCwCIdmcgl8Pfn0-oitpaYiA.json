@@ -414,5 +414,24 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_mGeHusdmzhMaQvUpcZplWlKp5NyEOtWHw"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-20T01:29:40.444Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "SHEPIL"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/3w1eSv7Y8EbIxuWeAXcQG_LjoCg9eqm60PGRZ2CPZGaQb3qT_GCUok2rjw_cCJGlc6g1p8oFAx4KGg=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "ПВА",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_nDGNeMyFV2yLsjsoNnfS2WZ-vp-Z68-zk"
   }
 ]
