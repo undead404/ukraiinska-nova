@@ -227,5 +227,24 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kIXoy4a7XEZcMBPZolc53zigVEEHE_noY"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-21T19:59:16.740Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "MANIN"
+    ],
+    "artistsPopularity": 1,
+    "imageUrl": "https://yt3.googleusercontent.com/Vmy8FNfK8x03NpeF71DsYk--N4aq6P-DkBy-CW-iOns2c-vkFOOnlVt24kqIq0xORrSWfVnMNpHS6hg=w544-h544-l90-rj",
+    "releaseDate": "2022",
+    "tags": [],
+    "title": "Золото Карпат",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_n_atBc1FdkJPDT4g-oFBlLs-uqhRMlxzU"
   }
 ]
