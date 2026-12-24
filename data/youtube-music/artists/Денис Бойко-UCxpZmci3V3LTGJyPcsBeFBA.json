@@ -693,5 +693,24 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_mCh2wUsBHL4EV8tuR8wQXqNcArcCU3o6I"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-24T17:56:55.066Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Денис Бойко"
+    ],
+    "artistsPopularity": 2,
+    "imageUrl": "https://yt3.googleusercontent.com/XeMe77SVYBskeUMxOZmpEVf-28Z9jGLdx3gblcUra4l3mIpax_jaud0UsSCtUAOVkh4gc3E_VEeYf7Rc=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "rozziebaty",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_m7FMi0diy0JwpATfYJCOu5VYX2yXUhSlQ"
   }
 ]

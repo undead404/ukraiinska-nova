@@ -2869,5 +2869,43 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_loo8Wdc4zfLQYf2MH5EMaivCwjh_1mNG0"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-24T17:57:17.815Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Колін"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/tiPkSYVedcmTQSgGJthtb3KCd1vVTEAhzBJTulsRZ2_L9a7nbHp8ak3RDa4UmF1Tr37dpCr-LS0OKE4=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "Падає Сніг",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_kDXOeV3uI-nKmzNVHKiybXt1SVCruCE7M"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-24T17:57:17.815Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Колін"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/EAcrriSo3InZ0itOSi7blcj_8XgP3e4id2INFQpjCok8XhdqPBKiVKAeDk2Cg6QEuZ3uiivT39asFQNU=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "Одна На Мільйон",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_mMoC1oP7RVI_AqK1dLYZzSBKMdyOwvY74"
   }
 ]

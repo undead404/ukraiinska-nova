@@ -40,6 +40,10 @@
       {
         "time": "2026-11-15T18:03:24.734Z",
         "type": "LOST"
+      },
+      {
+        "time": "2026-12-24T18:00:17.165Z",
+        "type": "FOUND"
       }
     ],
     "artists": [
@@ -97,6 +101,10 @@
       {
         "time": "2026-11-15T18:03:24.734Z",
         "type": "LOST"
+      },
+      {
+        "time": "2026-12-24T18:00:17.165Z",
+        "type": "FOUND"
       }
     ],
     "artists": [
@@ -154,6 +162,10 @@
       {
         "time": "2026-11-15T18:03:24.734Z",
         "type": "LOST"
+      },
+      {
+        "time": "2026-12-24T18:00:17.165Z",
+        "type": "FOUND"
       }
     ],
     "artists": [
@@ -325,6 +337,10 @@
       {
         "time": "2026-11-15T18:03:24.734Z",
         "type": "LOST"
+      },
+      {
+        "time": "2026-12-24T18:00:17.165Z",
+        "type": "FOUND"
       }
     ],
     "artists": [
@@ -382,6 +398,10 @@
       {
         "time": "2026-11-15T18:03:24.734Z",
         "type": "LOST"
+      },
+      {
+        "time": "2026-12-24T18:00:17.165Z",
+        "type": "FOUND"
       }
     ],
     "artists": [
@@ -439,6 +459,10 @@
       {
         "time": "2026-11-15T18:03:24.734Z",
         "type": "LOST"
+      },
+      {
+        "time": "2026-12-24T18:00:17.165Z",
+        "type": "FOUND"
       }
     ],
     "artists": [
@@ -496,6 +520,10 @@
       {
         "time": "2026-11-15T18:03:24.734Z",
         "type": "LOST"
+      },
+      {
+        "time": "2026-12-24T18:00:17.165Z",
+        "type": "FOUND"
       }
     ],
     "artists": [
@@ -553,6 +581,10 @@
       {
         "time": "2026-11-15T18:03:24.734Z",
         "type": "LOST"
+      },
+      {
+        "time": "2026-12-24T18:00:17.165Z",
+        "type": "FOUND"
       }
     ],
     "artists": [
@@ -610,6 +642,10 @@
       {
         "time": "2026-11-15T18:03:24.734Z",
         "type": "LOST"
+      },
+      {
+        "time": "2026-12-24T18:00:17.165Z",
+        "type": "FOUND"
       }
     ],
     "artists": [
@@ -667,6 +703,10 @@
       {
         "time": "2026-11-15T18:03:24.734Z",
         "type": "LOST"
+      },
+      {
+        "time": "2026-12-24T18:00:17.165Z",
+        "type": "FOUND"
       }
     ],
     "artists": [
@@ -724,6 +764,10 @@
       {
         "time": "2026-11-15T18:03:24.734Z",
         "type": "LOST"
+      },
+      {
+        "time": "2026-12-24T18:00:17.165Z",
+        "type": "FOUND"
       }
     ],
     "artists": [
@@ -895,6 +939,10 @@
       {
         "time": "2026-11-15T18:03:24.734Z",
         "type": "LOST"
+      },
+      {
+        "time": "2026-12-24T18:00:17.165Z",
+        "type": "FOUND"
       }
     ],
     "artists": [
@@ -952,6 +1000,10 @@
       {
         "time": "2026-11-15T18:03:24.734Z",
         "type": "LOST"
+      },
+      {
+        "time": "2026-12-24T18:00:17.165Z",
+        "type": "FOUND"
       }
     ],
     "artists": [
@@ -1009,6 +1061,10 @@
       {
         "time": "2026-11-15T18:03:24.734Z",
         "type": "LOST"
+      },
+      {
+        "time": "2026-12-24T18:00:17.165Z",
+        "type": "FOUND"
       }
     ],
     "artists": [
@@ -1066,6 +1122,10 @@
       {
         "time": "2026-11-15T18:03:24.734Z",
         "type": "LOST"
+      },
+      {
+        "time": "2026-12-24T18:00:17.165Z",
+        "type": "FOUND"
       }
     ],
     "artists": [
@@ -1123,6 +1183,10 @@
       {
         "time": "2026-11-15T18:03:24.734Z",
         "type": "LOST"
+      },
+      {
+        "time": "2026-12-24T18:00:17.165Z",
+        "type": "FOUND"
       }
     ],
     "artists": [
@@ -1164,6 +1228,10 @@
       {
         "time": "2026-11-15T18:03:24.734Z",
         "type": "LOST"
+      },
+      {
+        "time": "2026-12-24T18:00:17.165Z",
+        "type": "FOUND"
       }
     ],
     "artists": [
@@ -1179,5 +1247,47 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_lgtlClurqmop3U9q_KFSVAiO5bxK6BWrQ"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-24T18:00:17.165Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Tina Karol"
+    ],
+    "artistsPopularity": 4,
+    "imageUrl": "https://yt3.googleusercontent.com/la9xTIy4AGn0D0a75nizHwlykJ6Lsa1168UxrcjQZsmlr3Jh5pxfxsrzLFtavaee5R8taHC0WOx8C2A=w544-h544-l90-rj",
+    "releaseDate": "2016",
+    "tags": [
+      "pop"
+    ],
+    "title": "Колядки",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_nJAzDIkJkiunNybF04b1D1LVMrRL2SNGI"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-24T18:00:17.165Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Tina Karol"
+    ],
+    "artistsPopularity": 4,
+    "imageUrl": "https://yt3.googleusercontent.com/Is-41BILrYboIraoJ5ekNRhqkCVAiy4XXv0WLjUp0TZICubb15dEVVI5wsFN33c9HPRPlBIjOnIOoCA=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "pop"
+    ],
+    "title": "Кохання. Сльози. Маніфест. (Live)",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_lMVuQYQ5YRSY7ARaZfRjiYD2MYoLO36WQ"
   }
 ]

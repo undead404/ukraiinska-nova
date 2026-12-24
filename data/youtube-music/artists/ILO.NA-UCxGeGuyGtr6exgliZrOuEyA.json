@@ -671,5 +671,24 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_nikQ4MHiPkOL7lbk6ORqQsnUPDuoq_c74"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-24T17:58:47.496Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "ILO.NA"
+    ],
+    "artistsPopularity": 1,
+    "imageUrl": "https://yt3.googleusercontent.com/4iFhW6SbXlCs3dVVxB6i1GEv5F9cKjL_toRD9hwzSSBkKFgdM75LXCQTCu3Rnl6Zqe3TYDZvTpBllzvDdA=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "Хай ревуть леви",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_lTWFGlFPQndn17mvii5tOBEpBdBeHJQUU"
   }
 ]

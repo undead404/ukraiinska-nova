@@ -1138,5 +1138,26 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kljqI27bXUagB-MYY4kNz9kWWTgBwdg5g"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-24T18:00:07.814Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "TAYNA"
+    ],
+    "artistsPopularity": 4,
+    "imageUrl": "https://yt3.googleusercontent.com/LkIUjf6VVIpjTd-r2aRI0BOcc_thilBAAtlYUblITgLZN02sgJVLVnBdO-i0PEKVp_j2jcQhWu2Ifzd7aw=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "rap"
+    ],
+    "title": "Я ріка",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_kOYYQ8HgZyILPCsfwmJFcbP31EwLcEtzA"
   }
 ]
