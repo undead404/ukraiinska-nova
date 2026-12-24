@@ -902,5 +902,26 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_k_QL97SN-uu9UA0Xtcl2_jlszDJmzPACw"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-24T03:45:19.335Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Ostrovskyi"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/XUd1IX-4g-Wpi1A6_y8GQAiWQjhv5vcX0hg4crBbMCR_nkrIuBV-5TJk3Ctux-AVwD3RfDviKDFouQ5O1Q=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "pop"
+    ],
+    "title": "Дофамін",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_lrUt0EbUEgiO5va56Kg6aDRoJHWEKvoUY"
   }
 ]

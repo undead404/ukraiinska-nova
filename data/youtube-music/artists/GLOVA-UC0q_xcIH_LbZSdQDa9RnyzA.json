@@ -363,5 +363,43 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kNFjiY2MUIa3fY5IvGq0EDEpUonYK-Ds0"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-24T03:44:37.234Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "GLOVA"
+    ],
+    "artistsPopularity": 2,
+    "imageUrl": "https://yt3.googleusercontent.com/_UduaCq1xEuQYjOKfnF6zmn_R7gLPvPE-nYWa4LoQduZvoAQPfS1Rp6PhnAI4T8mnOZbBpJozBAMCtM=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "JEUNE GLO",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_mnbrrdgXIy-RxjWPbcqblotecXlbjzcjc"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-24T03:44:37.234Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "GLOVA"
+    ],
+    "artistsPopularity": 2,
+    "imageUrl": "https://yt3.googleusercontent.com/Vmy8FNfK8x03NpeF71DsYk--N4aq6P-DkBy-CW-iOns2c-vkFOOnlVt24kqIq0xORrSWfVnMNpHS6hg=w544-h544-l90-rj",
+    "releaseDate": "2022",
+    "tags": [],
+    "title": "Золото Карпат",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_n_atBc1FdkJPDT4g-oFBlLs-uqhRMlxzU"
   }
 ]
