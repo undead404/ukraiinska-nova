@@ -2907,5 +2907,24 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_mMoC1oP7RVI_AqK1dLYZzSBKMdyOwvY74"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-25T17:57:33.740Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Колін"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/6x324f1e3A0Gmh8cngvN2D9OLro8NFYT0XQfm9AqvSfdVkyAQ-VyqovmwbfnUaxlx_RMxZ9_O4_QwEgq6Q=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "Незабудка",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_kcXvEDWBeaVAfSHOmYSOu2z3DDsA59T_k"
   }
 ]
