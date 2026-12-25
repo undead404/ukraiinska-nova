@@ -548,5 +548,26 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kR0UeNHh_B8acT8xhG9jptsd_Z8k80zxc"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-25T11:10:40.497Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "THE ARMO"
+    ],
+    "artistsPopularity": 2,
+    "imageUrl": "https://yt3.googleusercontent.com/XDXgd4r1TfkTq9qPCndOvbiySEdpiOEv654rMWkbCr8AQ6jmV_Kbh5JpoJBiQfINjuXcTF5kkzEM4Gk=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "pop rock"
+    ],
+    "title": "Падав сніг",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_mLJHHU0oLEZ2Eteu2mL4icF796xIFxrlQ"
   }
 ]

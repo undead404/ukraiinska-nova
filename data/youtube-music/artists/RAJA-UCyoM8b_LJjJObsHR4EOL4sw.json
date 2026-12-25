@@ -781,6 +781,10 @@
       {
         "time": "2026-11-02T11:44:37.909Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-12-25T11:10:04.489Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -823,6 +827,10 @@
       {
         "time": "2026-12-04T11:19:53.453Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-12-25T11:10:04.489Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -943,5 +951,26 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_mCH-GOAPJOrsDdjoWHwzZ_D4VGyw4oSfw"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-25T11:10:04.490Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "RAJA"
+    ],
+    "artistsPopularity": 4,
+    "imageUrl": "https://yt3.googleusercontent.com/jU_HHxzfROTwLU77fnBs5EFYp29wSNbPib_hs0NU_czq7veOv6vn-Xh_TruPsYuqQ1VD4vXnXy1SCp8=w544-h544-l90-rj",
+    "releaseDate": "2020",
+    "tags": [
+      "electronic"
+    ],
+    "title": "Анаконда",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_luqZdb2BFfw1pO77XKHH74hTgOw068ylM"
   }
 ]

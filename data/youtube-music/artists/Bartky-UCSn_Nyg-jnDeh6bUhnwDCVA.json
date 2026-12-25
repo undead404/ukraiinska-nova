@@ -328,5 +328,27 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_nxInb5nhSZ4CE1ki3nzL49P2sz9mSWzRY"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-25T11:08:31.039Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Bartky"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/DY7RzekXPesLZJhOk-5-AvVvmVRWq5zPwUZnc8QZsGUYCORc9U40tw5phVXo_Il6QVoW6Kopeq3ZHFeb=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "metal",
+      "folk"
+    ],
+    "title": "Ozerechko",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_nsOAsmjHGBvHfEijQtO41UH1Km3BLm7Kg"
   }
 ]
