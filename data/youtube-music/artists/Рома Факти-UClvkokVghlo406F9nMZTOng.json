@@ -544,5 +544,26 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_mILJfNoYLzNUUQbn9iw-dhOOWjiHwUidw"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-26T10:39:21.836Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Рома Факти"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/5jsFyjh_325OCFPS18qMgZk1Exw51PAU___RL_13hjOrI6cKgLQYgfVmP3q1qocvEEDCWm3UWPBI_Z0a=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "rap"
+    ],
+    "title": "STYLE MAN",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_m6Xw9_I0I9_OkQHgTQ9ee64XoP4Gqvwy0"
   }
 ]
