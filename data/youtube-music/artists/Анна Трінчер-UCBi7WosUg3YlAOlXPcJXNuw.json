@@ -70,6 +70,10 @@
       {
         "time": "2025-10-09T16:49:41.412Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-12-26T16:40:26.708Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -1546,6 +1550,10 @@
       {
         "time": "2025-10-09T16:49:41.412Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-12-26T16:40:26.708Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -1932,5 +1940,47 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_k4mBLq5zYWzAX5b2XMi4HMn-YG8Ukmhyw"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-26T16:40:26.709Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Анна Трінчер"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/MeVyKW0xPY7A3hg9gxsM78So5wPMeXMJTJ4v_NS0-OmVGPDfao1ahD4zTz_mH8BndVxTIGzRcILQKW6V=w544-h544-l90-rj",
+    "releaseDate": "2024",
+    "tags": [
+      "pop"
+    ],
+    "title": "Бар за баром",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_m5bfFypA7qvxG40TYoOJaaAJU33cyjA0k"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-26T16:40:26.709Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Анна Трінчер"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/4aAVhTj7JfwO3uhpV3KdZhUTUbgC3KyZJcR8Xbu3zLqOzzVbe2Me9tdDwOvXyD06gMlzcCqB-jwEQpYB=w544-h544-l90-rj",
+    "releaseDate": "2024",
+    "tags": [
+      "pop"
+    ],
+    "title": "Бар за баром (Lamba Music Remix)",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_k9ry87muTsHkoaW8Xqnw-jDF2jebquLV8"
   }
 ]
