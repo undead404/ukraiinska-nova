@@ -328,6 +328,10 @@
       {
         "time": "2026-07-23T20:44:26.262Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-12-26T20:31:22.973Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -1648,5 +1652,27 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kuEhWo3BPWTPQQDNmmCiZOKEBEX3bGcM0"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-26T20:31:22.974Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Adam"
+    ],
+    "artistsPopularity": 4,
+    "imageUrl": "https://yt3.googleusercontent.com/gjXvx5IaeIlDHLcnC21P5I1Lp88fN9xsTIoW2G9dd8XLWMYTOMX6d6WYibxVyOuueX550hHCln1083Wo=w544-h544-l90-rj",
+    "releaseDate": "2019",
+    "tags": [
+      "dark electro",
+      "ebm"
+    ],
+    "title": "Та самая",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_km7UKFNcFWrq0hdjpcBzj7-dfGkIv-Lro"
   }
 ]

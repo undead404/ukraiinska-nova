@@ -859,5 +859,24 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_mxCHEwZoXfn41NgYMXiotmriOIVgCXFnA"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-26T20:33:34.264Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "YATSUTA"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/PGC6e0OTPjrpSCyLDwmDKsjUWoZhowx3y0kz0as038FmgFFLmsWeq9tO57bpn7T99pLLBnqoCd0jdDw=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "З Різдвом",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_l1qmYdiVAAtXES6et-spkoRX8y5oiPwUI"
   }
 ]
