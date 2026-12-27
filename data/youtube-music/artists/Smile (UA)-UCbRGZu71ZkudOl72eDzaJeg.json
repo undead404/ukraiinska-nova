@@ -264,5 +264,24 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_nOrvohdZwUvC012Yog0PBmmYtNzKiV_WY"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-27T06:39:28.598Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Smile (UA)"
+    ],
+    "artistsPopularity": 0,
+    "imageUrl": "https://yt3.googleusercontent.com/6i2yUMjgR7Ydb8y_iqk-CT3Bp5H9BfTUOuJe_w87_Ir7bCKNbnM3fTpdUXGUS8dyIq6rgu_jkdlObqnxhA=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "Lied Über Eva",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_n3NiptXIq_CqDLbbTuCT-MeLYC32F_KS0"
   }
 ]

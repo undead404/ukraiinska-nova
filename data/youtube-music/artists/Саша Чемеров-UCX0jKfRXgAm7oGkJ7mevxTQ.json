@@ -816,5 +816,27 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_nDCIhNL13baMVIjI-9KtdUNW1cxxpPXmQ"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-27T06:37:31.568Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Саша Чемеров"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/_DPaxiQeTCwWbsUWkaiEnV1OYlRB570y6lxHrFhSVRvG2nzergg8TPTj9TVJFTYO7emeLgElGVLtz3Taog=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "pop rock",
+      "rock"
+    ],
+    "title": "Артист",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_l8ppibb8xBu3iq_fvrVh6bS9fpGqtcpus"
   }
 ]

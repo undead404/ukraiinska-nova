@@ -394,5 +394,27 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_mPtiCOj5bJbZaUCv4YuY-LLJ6YPL8Giy0"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-27T06:38:02.796Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "C23"
+    ],
+    "artistsPopularity": 2,
+    "imageUrl": "https://yt3.googleusercontent.com/AgjlEKqFpiNlOrJ-Op5D7OPNSsNCPkicketPAn3w5M_kkimLuOqSqcC6T5e3kmW4PJ1we6f0wAvrvpvh=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "rap",
+      "dubstep"
+    ],
+    "title": "Просто тіп",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_mVrYcnOPksN2M1LpnzYK9pySYrI6myOm8"
   }
 ]

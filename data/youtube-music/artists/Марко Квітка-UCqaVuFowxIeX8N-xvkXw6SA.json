@@ -250,5 +250,26 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_lLSohP1stPcg1mtaz-0xjlSsxX9rG7O2g"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-27T06:37:10.252Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "MARKO KVITKA"
+    ],
+    "artistsPopularity": 1,
+    "imageUrl": "https://yt3.googleusercontent.com/ve9oFjqWxPSflQote9PEPwBvEhYhzC7cbNS5ewyadM4qLCjv781deKVWykFCt_aUCgs2wLC8XNDnFKit=w544-h544-l90-rj",
+    "releaseDate": "2023",
+    "tags": [
+      "pop"
+    ],
+    "title": "Чумацький шлях",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_mQSRS_sw6zIg48dRLGcqgFxBNZbDTBT5A"
   }
 ]

@@ -779,5 +779,26 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_nArPFP9ozo_neJDoODHxiDVhcK8FxKV24"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-27T06:37:50.984Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Alex Yarmak"
+    ],
+    "artistsPopularity": 4,
+    "imageUrl": "https://yt3.googleusercontent.com/DbVqcyqEe3cAHHDe6UWTTogpgTxcm4Aj1x8-3TShk9rXupi2RV3Dav_t6U6gDOORU73HSCgB2DU1zo9n=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "metal"
+    ],
+    "title": "Uwa! So Temperate",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_kXGmw7fxgSPcSDkxpsw7diL2frwXwLb-4"
   }
 ]
