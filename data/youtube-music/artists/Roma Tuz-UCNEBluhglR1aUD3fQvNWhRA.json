@@ -290,5 +290,26 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kasujmtcBa3iRdGPLIcVPuoG83r-a22vM"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-27T14:03:00.498Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "ROMA TUZ"
+    ],
+    "artistsPopularity": 2,
+    "imageUrl": "https://yt3.googleusercontent.com/j_PH-uxIAuN0qtYkOogxpmjhJUlOq4IDs1cDuWNrRaHrI6EH7ysEuS2TRFy6QHEdYCs6r3_Sbk3bJ-o=w544-h544-l90-rj",
+    "releaseDate": "2022",
+    "tags": [
+      "pop"
+    ],
+    "title": "Вальс",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_m4LNzcIm0u7ejKGLF0QvPIH5KQs2ScJhE"
   }
 ]

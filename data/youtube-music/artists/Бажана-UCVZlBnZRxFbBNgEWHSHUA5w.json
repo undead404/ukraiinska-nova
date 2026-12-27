@@ -226,5 +226,24 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_lwrATHpPzwwayA4HP-Bk0Fw44kfz2SNmI"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-27T14:00:17.466Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Bazhana"
+    ],
+    "artistsPopularity": 1,
+    "imageUrl": "https://yt3.googleusercontent.com/VgfiSCtNaqsqADBlh2IGKbNjHxfg4JIwVRr1iZ0MR94LVGDvkSTQ5aXVB_AFnZB_lFY9ZnAMf-F7mEI-=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "Гірлянди",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_mVMW4UPipSM183syMiiU6eNL4hEC0ZGos"
   }
 ]
