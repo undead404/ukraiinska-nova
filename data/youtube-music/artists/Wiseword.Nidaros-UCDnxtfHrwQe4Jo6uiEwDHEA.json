@@ -240,5 +240,27 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_lLZ0ZHo_qbFZBhYgACXy1vv0qHdQv_5Ew"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-27T00:10:03.074Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Wiseword.Nidaros"
+    ],
+    "artistsPopularity": 2,
+    "imageUrl": "https://yt3.googleusercontent.com/CThW9uojbbmB0JS6cYg3vOOd9hbrmp5W6slYAD4cUL6yl35wZUXj77oZ6coNM3EDiqewcRoyyTYvRsWUkw=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "dark folk",
+      "neofolk"
+    ],
+    "title": "Четвер",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_mIVcnRBa46LwMO1k_E6j4rxYbuLGpah4E"
   }
 ]
