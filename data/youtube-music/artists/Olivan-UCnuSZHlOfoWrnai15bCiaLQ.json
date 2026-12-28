@@ -1506,5 +1506,24 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kt4PSuDgk_L6XvX04zu5lB1AMMmZBZ8M0"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-28T12:33:26.522Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Olivan"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/9quskMvm7yPe4Hat-Y9L4fxGqsuxJaM_oDXbpeT0ajF2u15dr0Z6d4LeI7gOaCYX43v1Yb-xXBZxwFo7=w544-h544-l90-rj",
+    "releaseDate": "2023",
+    "tags": [],
+    "title": "Ти мій світ",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_mAfQOzBPxoF1DIG0O6iKkxg-0j_qoxU9g"
   }
 ]

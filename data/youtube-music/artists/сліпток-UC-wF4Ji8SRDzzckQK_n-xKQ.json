@@ -46,6 +46,10 @@
       {
         "time": "2026-03-18T12:01:21.740Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-12-28T12:31:25.280Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -313,5 +317,47 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kP_soOXI8Ifg9pMU9NX-Cmkjz4shUPCoQ"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-28T12:31:25.281Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "сліпток"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/CnAi8UdxsGojXxjqM6nbKdrYu5FsfNL3bvIhEF-TDHoaaLzBwvNReS9L81yz0hb5tiECOCvfaLdlA2RS=w544-h544-l90-rj",
+    "releaseDate": "2025",
+    "tags": [
+      "indie rock"
+    ],
+    "title": "Їх не в'януть почуття",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_kfTKpWn_m5VPpcqiys3ZNqIBLSt6hEtxc"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-28T12:31:25.281Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "сліпток"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/OwgzyIbs7UoogBDGzUqCOWS6lSPUFWGgDJiD7ZcxC1aNm4CyEgcwRWW99m6f_RgvI1WuxgCOw7Zo6bNy=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "indie rock"
+    ],
+    "title": "Брехати (Live)",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_mY_ExMu8crOqE9EAsHs_XjSIpJ6FPXT-w"
   }
 ]

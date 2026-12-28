@@ -529,5 +529,26 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_nVaJZqWRPimEcvGz-XHc7FNNZSA1WJqng"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-28T12:32:00.612Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "askwhen"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/me2uDsHykW1xSgw1K69bvvf4lDPtxRM6nAzzxxIrpOBf5yTw-dSZFLa0aqYhXihQJGB_4PYYQycc6yYd=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "rap"
+    ],
+    "title": "22",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_loAaqRtWpei51-aH9dT1JjCwI30irdejs"
   }
 ]

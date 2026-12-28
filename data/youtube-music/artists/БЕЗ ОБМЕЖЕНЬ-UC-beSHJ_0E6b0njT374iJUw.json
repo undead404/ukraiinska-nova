@@ -430,6 +430,10 @@
       {
         "time": "2026-11-19T12:10:22.750Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-12-28T12:30:24.400Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -576,5 +580,27 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_lhn-j3JSMGJWJ010MpCyVGibZ_v0apbH0"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-28T12:30:24.400Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "БЕЗ ОБМЕЖЕНЬ"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/m7iR-wlGq0VqecojaeZyYMI6VqQLrreHD3f2P8pquGujuaBzyhaA-dQDUamAMR0uF9wS1iF0Wlkk0A=w544-h544-l90-rj",
+    "releaseDate": "2015",
+    "tags": [
+      "rock",
+      "rap"
+    ],
+    "title": "#DИХАЮТОБОЮ",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_lSntRquNiZlKYyUaxz-XxoJyr_xdiHK2g"
   }
 ]

@@ -1250,5 +1250,26 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_mcDl1Dyuh_0M4_wVk8rt1H3DHerSreLZA"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-28T12:31:51.535Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Alena Omargalieva"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/833fqY79LRNbgCctX4oeMN6YSkV4_82Cji0G_Euq6UCqsfYGayaJolLLE1YLqbMrC7cr5R7zY-qSQQ7c=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "pop"
+    ],
+    "title": "Діджей",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_mWMtrdEDi8iI4WWTBWRss6521z2DyPdZw"
   }
 ]

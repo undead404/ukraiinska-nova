@@ -894,5 +894,24 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_m3oDgkv_yxqdYFsgIy4nKDtVYzSLn0yz4"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-28T12:30:58.984Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "МОВА"
+    ],
+    "artistsPopularity": 1,
+    "imageUrl": "https://yt3.googleusercontent.com/-8kCtlrKFlBuRHLdZx-IXbjpuJiK-Q-8q5-XKBpJqxRor7Dg0FLlpdFFlyVBjrNOnCrhinJDB6t9jS0Jaw=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "Я — твоє крило",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_lOgTf3PhXKDSznyRnE-4Cg7FsdYtIZG7E"
   }
 ]

@@ -978,5 +978,27 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_nnu9YGW5kIl2GMpsSJ6CRNTs67GAxKI9U"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-28T12:31:40.603Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "хейтспіч"
+    ],
+    "artistsPopularity": 4,
+    "imageUrl": "https://yt3.googleusercontent.com/vPO1_p36Uqxrx0KJVeeXHnzajxOQ3GM_pNYnbv52riZdTx7mjEJglEGHgJGoi5qZ23K7cXRgh35FIZYJ8Q=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "dance-punk",
+      "punk rock"
+    ],
+    "title": "ТОЙОТА ХАЙЛЮКС",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_m3xHFnlQAtOiD3zpyblCZMPbhYUJ5ovvQ"
   }
 ]
