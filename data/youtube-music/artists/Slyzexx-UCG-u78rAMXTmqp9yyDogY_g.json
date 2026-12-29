@@ -2882,6 +2882,10 @@
       {
         "time": "2026-06-25T21:20:44.046Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-12-29T21:39:08.227Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -2949,6 +2953,10 @@
       {
         "time": "2026-06-25T21:20:44.046Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-12-29T21:39:08.227Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -7986,5 +7994,43 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_nFCLc2q71M739KbF1O2SKYuXqkJbG9CbM"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-29T21:39:08.228Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Slyzexx"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/OOFyz8kzI0W8V8P-jlMgKSRBq5Bvb5qdaZf5dtpC_pwA9iryvqPeZo3bZCL3ghX331qMuDb8vTOwzJUU=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "Delincuente",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_lJg-6-fAkZn0yOqvi6nBNZS9zijS-SfSg"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-29T21:39:08.228Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Slyzexx"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/JwPz9P5btX_7BoIu-XhA2u-U89V-fpQbh9a6EIx2SDFn8GZBGW39o6Jd04n2bCrWGPYvK4x83Io43bJuwg=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "Space destroy",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_nEgicI9SFe_IqGMpWYulg4QWWwYtgg3n8"
   }
 ]
