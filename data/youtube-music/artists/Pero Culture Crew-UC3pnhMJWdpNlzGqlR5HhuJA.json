@@ -586,5 +586,47 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_nLqIe5UWh8rlxWeZFqd21MxknavZ6CZI4"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-29T05:00:41.900Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Pero Culture Crew"
+    ],
+    "artistsPopularity": 2,
+    "imageUrl": "https://yt3.googleusercontent.com/ahOUsVCQ3dprhJVg3v275ocDrNc6KzYRtpC-nG5VGcuk2P8K2QKidExA8gJhFcsgsdGmBYmOQR03HG4Q=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "rap"
+    ],
+    "title": "Бетонні рампи",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_lACeUI12Gg-SD4FoHWY_B_jupiCewsToQ"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-29T05:00:41.900Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Pero Culture Crew"
+    ],
+    "artistsPopularity": 2,
+    "imageUrl": "https://yt3.googleusercontent.com/LqFal60p9AZwsHEf8t0yuBbQ2-_VozB25XI4U18Ab0YNnYteWcwwZhAEPqgMIJH2d7oMo5A0D5kI7mM8Eg=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "rap"
+    ],
+    "title": "Toxic (feat. DJ Shon)",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_mErbKeA5UrixIiUU0N7zZX-gs9b4AqVCQ"
   }
 ]

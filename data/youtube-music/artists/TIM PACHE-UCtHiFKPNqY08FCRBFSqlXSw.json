@@ -245,5 +245,24 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_lw5PZG7d-vxUkIC7ZerR_YLfNGSmbjW24"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-29T05:01:46.030Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "TIM PACHE"
+    ],
+    "artistsPopularity": 1,
+    "imageUrl": "https://yt3.googleusercontent.com/Trot3kW8XyMx-KZw9zp8Tl0Hz7v5OnYHjEJ56i4JpCuSWP5CbfPouasOwsz4R8s9F_WU2DTIkcjt2QGV=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "Давно пора",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_mZNuWHmj5WPR7sM8zgXUGUPGFnV6tMfkM"
   }
 ]

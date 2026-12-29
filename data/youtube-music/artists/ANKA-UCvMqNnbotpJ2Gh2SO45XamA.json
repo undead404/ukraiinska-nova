@@ -502,5 +502,26 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_nddwKAusiRYsFpxMCetywUZC43Dl-GatE"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-29T04:59:19.934Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "ANKA"
+    ],
+    "artistsPopularity": 4,
+    "imageUrl": "https://yt3.googleusercontent.com/4LDw1XT9hmAXLdWnAOxfQFbLE8IlltZ1MdD-IJisQYuXY_9GhbjIP4UmLrIJcQLEeVFaNgRR4cafyycg=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "electronic"
+    ],
+    "title": "Біле личко (Porcelain face)",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_l0ovjK5Z4EN42jeqVLqMOKB-x6VW6vDAs"
   }
 ]
