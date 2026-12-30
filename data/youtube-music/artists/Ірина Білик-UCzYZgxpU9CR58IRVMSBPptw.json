@@ -837,6 +837,10 @@
       {
         "time": "2026-12-19T02:42:21.894Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-12-30T02:15:46.096Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -1020,5 +1024,26 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_lFS2-_beS2v_AUWbudTgeYj_C8sDxGcRQ"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-30T02:15:46.097Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Ирина Билык"
+    ],
+    "artistsPopularity": 4,
+    "imageUrl": "https://yt3.googleusercontent.com/ENMQsOYupPsUYIC02fqgqUPddNSRhXrLMMXITcSL7FWeeYP_JTxd32J7xnMVRSPYI1xVm-M-Ixrn2Bbmig=w544-h544-l90-rj",
+    "releaseDate": "2008",
+    "tags": [
+      "pop"
+    ],
+    "title": "Na Bis",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_k_ImjIgEW3ILPdsK28yreztoTmsuwd8-U"
   }
 ]
