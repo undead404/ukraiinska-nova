@@ -812,5 +812,28 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_mxaqE4S_vRm2wZAAelc6xhx3GXouUEGrM"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-31T22:18:22.551Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "SANNA"
+    ],
+    "artistsPopularity": 4,
+    "imageUrl": "https://yt3.googleusercontent.com/881rUXGxja_QzZBc895ZficWVTnkDjf55GSnKo95sjFl-y4I64hrJiu0t2hgSMIDupTQyLSbs5vo-cw=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "folk",
+      "pop",
+      "singer-songwriter"
+    ],
+    "title": "Козак відʼїжджає",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_kDydaRXaEFQBpuzczOw5MDztI43kPNdCQ"
   }
 ]

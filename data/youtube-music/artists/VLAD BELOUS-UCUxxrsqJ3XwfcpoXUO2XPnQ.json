@@ -663,5 +663,24 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_m2OTtjBnWKimglNgFdyLxqMLKmKouC4BU"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-31T22:19:27.954Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "VLAD BELOUS"
+    ],
+    "artistsPopularity": 1,
+    "imageUrl": "https://yt3.googleusercontent.com/-cItzx9YxCQVdRbG3u4jEYQcDDyKSXIvY6W6pxhY3FCHzndyfvIZ69LCgB6XRIvbNMcbLFOFaJ6isQLy=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "По венам",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_ly8q1XLshEfaJsAhRGKlMBBT2CF_wLuV4"
   }
 ]
