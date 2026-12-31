@@ -713,5 +713,24 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_mzvvEgu6lUgUmBC-cwrHkRCumCjg3m-Ro"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-31T07:25:44.160Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Андрій Кравченко"
+    ],
+    "artistsPopularity": 2,
+    "imageUrl": "https://yt3.googleusercontent.com/JmKPjOLhfewpUatOIJ6H8q_5F7ImaCDskINNDpa5bWk5NsN6h2tGJCtmANbIQW0fbDFAhspa4GDJWENy=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "Для тебе",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_n3vJOF7XPuhnqJJqEyoCLv3NPY2K6hKGU"
   }
 ]

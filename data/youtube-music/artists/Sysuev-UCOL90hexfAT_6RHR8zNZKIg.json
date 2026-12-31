@@ -5709,5 +5709,26 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_ngtL1Leq1CVd8V8yx8i7xOgE9rrz51zws"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-31T07:28:54.859Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Sysuev"
+    ],
+    "artistsPopularity": 2,
+    "imageUrl": "https://yt3.googleusercontent.com/0TerLjxf9q2oVrwQIn3vseVS3un0AdATte7tN2rZWVkzmb96GnXPtvP1PNIZHfz24F3QTGQ9L1e5-Trg=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "pop"
+    ],
+    "title": "На Різдво",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_mYg0AioqiFTZtRgTgVOp8FP8kUdjd3uuI"
   }
 ]

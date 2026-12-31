@@ -702,5 +702,26 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_nyfaKSB1nMT9BVav2mtflKFcZsbxzFIJ8"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-31T07:25:35.348Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "032nimble"
+    ],
+    "artistsPopularity": 2,
+    "imageUrl": "https://yt3.googleusercontent.com/NafQShYAaotrRF8QnaHrMBRTh-bknUDG6UhYtkpswpIWA9sn58x6YQtPrzH7wM3w45x62PVbbuz3MB1_=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "rap"
+    ],
+    "title": "TRAPHOUSE",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_nN3zRvmTfLTSX9KC2w8Ry00LIntbf3KsU"
   }
 ]
