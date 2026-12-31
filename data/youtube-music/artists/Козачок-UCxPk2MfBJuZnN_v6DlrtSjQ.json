@@ -1478,6 +1478,10 @@
       {
         "time": "2026-10-01T15:41:43.809Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-12-31T15:46:42.883Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -2827,6 +2831,10 @@
       {
         "time": "2026-10-01T15:41:43.809Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-12-31T15:46:42.883Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -3593,5 +3601,47 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_niT1GGZjusvbTdTnTbANKgscrYJGcczRA"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-31T15:46:42.883Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Козачок"
+    ],
+    "artistsPopularity": 2,
+    "imageUrl": "https://yt3.googleusercontent.com/VhsLtJ0EtUTK7-vt2aREE03YrnQyDPjBFxTf2SOklnY3MgLF2PlQSbvqN0UgGmhzvsnjg4DRarmKQCdG=w544-h544-l90-rj",
+    "releaseDate": "2020",
+    "tags": [
+      "rap"
+    ],
+    "title": "Степан Бандера",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_m5kWY5K9BoCf8djaBIE_XbZdHuM8KrmYc"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-31T15:46:42.883Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Козачок"
+    ],
+    "artistsPopularity": 2,
+    "imageUrl": "https://yt3.googleusercontent.com/LukBUdNb8nZFWqfRC0bNrv6wmeec0VggaFqZuwyP-uZnQbm4sW78nmF9u9o0TOAgVSaJMKK7jXnWkCOP=w544-h544-l90-rj",
+    "releaseDate": "2019",
+    "tags": [
+      "rap"
+    ],
+    "title": "Баба без глаза",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_lzHy17pmNNOkAHcqcLZ5jYxubRElBFwF4"
   }
 ]

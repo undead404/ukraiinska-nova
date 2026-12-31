@@ -2543,5 +2543,47 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_lHyHuBBedtanI7mtI-8ZZyJgHf-GQ5W7w"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-31T15:50:05.436Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Volkanov"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/3qyjHlJUnLzGkx1yAbTUgoiK6m82BMvYAz849XWrJevzQSKdCEi3ydsPmosSJi30AjVoJPOmaonPjb0p=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "pop"
+    ],
+    "title": "Якщо сьогодні «хорошо», то завтра буде «плохо»",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_l7QADW5TmFmN1cj2TsgHQ4SfhLTFCMFDQ"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-31T15:50:05.436Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Volkanov"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/vioz7x8stfLpcbYMOl8DlKiNyQmDikZtaOk0bq1iNkaiXvnNueJLvamZrHNC16ZSUyFAU3oeEP2FhJWbow=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "pop"
+    ],
+    "title": "Говорила",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_kOKGD0X1EphFRjs0E7iq1_AZOSoLVkw04"
   }
 ]

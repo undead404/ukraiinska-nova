@@ -558,5 +558,28 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_muB3UuQBU680XFN-6BVTnioWOFKbqrl0c"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-31T15:46:50.940Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Микола Серпень"
+    ],
+    "artistsPopularity": 2,
+    "imageUrl": "https://yt3.googleusercontent.com/2x1phNPLprxQgBQ-Hmj_MS-AoB8NE2GsDaAFY8R1yUN8YBQ1dEkSY_0MziCtzE9hXHOUaFsrq7S0NPMS=w544-h544-l90-rj",
+    "releaseDate": "2025",
+    "tags": [
+      "electronic",
+      "electropop",
+      "indie pop"
+    ],
+    "title": "Серпень (Yaroslav Tretiak Remix)",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_kgu40EOee2OVdW9cFXA-RMJ7w03DsmLKc"
   }
 ]

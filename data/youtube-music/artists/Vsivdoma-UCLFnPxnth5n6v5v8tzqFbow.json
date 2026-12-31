@@ -713,5 +713,24 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kbywnkzu2e1MR6M9YgptxpGBDlvVMCJ10"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-31T15:50:10.794Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Vsivdoma"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/H1MgXx6H_cZyhhjt_IovVQ26yFiEhbjxd7LpMQCDosAWMvn5k0vFZG7LSk5lP5LCTXInjwE26XkHibfT=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "Жива Вода",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_nTaWbN4bWESiHDsp5AJJFiSCeHcSL_YiQ"
   }
 ]

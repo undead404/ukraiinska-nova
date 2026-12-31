@@ -491,5 +491,26 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_lcyWM49MI25RD4oPAUGDdXW1qNiP3k5fc"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-31T15:48:19.844Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Gunna Chorna"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/W8CSXD-dxVuFiSkrWGmWogHSeZiI2Gq8B9MB8ljiCPHgQ6Fckuow8JpItb3spW9MfWgCABN9-TgU25jDkw=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "pop"
+    ],
+    "title": "Потяг",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_nWe3eIkUm8KptqWYWMTa6jeqpilERPXPI"
   }
 ]

@@ -163,6 +163,10 @@
       {
         "time": "2026-07-05T15:05:23.601Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-12-31T15:49:35.883Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -343,6 +347,10 @@
       {
         "time": "2026-07-05T15:05:23.601Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-12-31T15:49:35.883Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -388,6 +396,10 @@
       {
         "time": "2026-07-05T15:05:23.601Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-12-31T15:49:35.883Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -433,6 +445,10 @@
       {
         "time": "2026-07-05T15:05:23.601Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-12-31T15:49:35.883Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -478,6 +494,10 @@
       {
         "time": "2026-07-05T15:05:23.601Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-12-31T15:49:35.883Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -814,5 +834,110 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_lHq6bQa5CWmDRpc0ZSq4d2Rj092ye5D4g"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-31T15:49:35.883Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Ruslana"
+    ],
+    "artistsPopularity": 5,
+    "imageUrl": "https://yt3.googleusercontent.com/Iai4OyrGUyWD_TijGQAk0iDSgdR5MPpuOcq2VmeRPVbAdq4-ONL2LI_K8rPViRCWs7SdG10CIr3qDBvqnw=w544-h544-l90-rj",
+    "releaseDate": "2013",
+    "tags": [
+      "pop"
+    ],
+    "title": "ДИКІ ТАНЦІ",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_kHiSo8tp5sAVs2N0TofYLeOfq1ojvsJng"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-31T15:49:35.883Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Ruslana"
+    ],
+    "artistsPopularity": 5,
+    "imageUrl": "https://yt3.googleusercontent.com/v-3OwsTFbYjJ9tvIcrl6Ya5EKsaslAwdyDDo_7vxYaeWb-OTUWGtxedAUjxWnJUjESYx8uNULPl9MP0=w544-h544-l90-rj",
+    "releaseDate": "2013",
+    "tags": [
+      "pop"
+    ],
+    "title": "АМАЗОНКА",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_nQWCewamVcHUSy9oeLpoZ_XiMZwLygbRo"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-31T15:49:35.883Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Ruslana"
+    ],
+    "artistsPopularity": 5,
+    "imageUrl": "https://yt3.googleusercontent.com/4n3Q2yZOfKhNgHAV7ozIipzpbPvxeA-GbCfxFjirnS61UQN4_6N0Xw8HJmN6LQEzUJw3-tTJ6eaUTQWg=w544-h544-l90-rj",
+    "releaseDate": "2013",
+    "tags": [
+      "pop"
+    ],
+    "title": "WILD DANCES",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_k_xlPSo6z3X_zNgzgJ0zpB8f_8ckC088c"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-31T15:49:35.883Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Ruslana"
+    ],
+    "artistsPopularity": 5,
+    "imageUrl": "https://yt3.googleusercontent.com/BfKSPJYr4rtEGnUHKnSVh57Y5tpGC_Ng_e3k1hbzoEFCHPP9mJeFfwsllEYccVauT23evUV3GoByZdAT=w544-h544-l90-rj",
+    "releaseDate": "2008",
+    "tags": [
+      "pop"
+    ],
+    "title": "Wild Energy",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_nXqaDCm36UoaEjpQ29OWVfi6t5thVRVKA"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-31T15:49:35.883Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Ruslana"
+    ],
+    "artistsPopularity": 5,
+    "imageUrl": "https://yt3.googleusercontent.com/NvavHBP_XWugFqnyLhbjSfG7zS9Y71WtqBj1nnBGUCnJz6Cw5OPQ4TGSlqhEtsIcUwe9UiVZ71zIK42g=w544-h544-l90-rj",
+    "releaseDate": "2003",
+    "tags": [
+      "pop"
+    ],
+    "title": "ДОБРИЙ ВЕЧІР,ТОБІ",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_llIOJ5dMLkz7i0tI6hmSjA7YBUSwqHK1Y"
   }
 ]

@@ -650,6 +650,10 @@
       {
         "time": "2026-03-18T15:10:49.694Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2026-12-31T15:48:05.952Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -706,5 +710,24 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_mRvcQY7dxK8YitXxbLjTTRiPCWvXGyKFQ"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2026-12-31T15:48:05.952Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Forlen"
+    ],
+    "artistsPopularity": 2,
+    "imageUrl": "https://yt3.googleusercontent.com/DzgAEgomgkM19PdetsoRlQhchZ3bjivzupIVfb3frqWmQ6w6kAp7HmZrhm0P877c70bVbI8mUjfW5UA=w544-h544-l90-rj",
+    "releaseDate": "2018",
+    "tags": [],
+    "title": "Блюз буденних днів (Attwood Remix)",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_mMkjQg1pL7H_cYEyrJwH88OMi5bSA0c3g"
   }
 ]
