@@ -972,5 +972,26 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_luqZdb2BFfw1pO77XKHH74hTgOw068ylM"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2027-01-01T11:55:25.329Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "RAJA"
+    ],
+    "artistsPopularity": 4,
+    "imageUrl": "https://yt3.googleusercontent.com/_45-zAogGa537QTahvhFk9h4W8WQUujKtgnnVJjNlHlqTIGjyQRX20a36_0yj9o-EUU_jMR7BjbiJ_4=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "electronic"
+    ],
+    "title": "Kvita (feat. TORNADA)",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_kFBfbCIEgDH0RWikKflm2w1ctcwTJ6Nd4"
   }
 ]
