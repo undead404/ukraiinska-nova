@@ -290,6 +290,10 @@
       {
         "time": "2026-07-23T20:44:26.262Z",
         "type": "FOUND"
+      },
+      {
+        "time": "2027-01-01T20:32:36.593Z",
+        "type": "LOST"
       }
     ],
     "artists": [
@@ -1674,5 +1678,27 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_km7UKFNcFWrq0hdjpcBzj7-dfGkIv-Lro"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2027-01-01T20:32:36.593Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Adam"
+    ],
+    "artistsPopularity": 4,
+    "imageUrl": "https://yt3.googleusercontent.com/4w7npXOL3F-tVLmldrCUJybAU8k0-p9YYTFvvM_s06J0sXHQyugBtvNfJscFcnfuISD_jfmTudnozEs=w544-h544-l90-rj",
+    "releaseDate": "2019",
+    "tags": [
+      "dark electro",
+      "ebm"
+    ],
+    "title": "Нарисованная мелом",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_mOniElftRklp7L-8_7DWXYxGok1Tbw4H4"
   }
 ]

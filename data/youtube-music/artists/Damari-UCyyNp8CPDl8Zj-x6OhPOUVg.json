@@ -302,5 +302,24 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_m5O-siLdwQE-cuxQqUc9Pmv1gIADEs_Rk"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2027-01-01T20:32:47.949Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Damari"
+    ],
+    "artistsPopularity": 2,
+    "imageUrl": "https://yt3.googleusercontent.com/RvRxZ2Qnvh-jIaodbVEWbmBoDfNLUBPK2PMpZW7r2IkBAKTHCFxH0U6LNXDBGzKzfuleVdsR1hAXiRY0zA=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [],
+    "title": "Like Freedom",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_nYa_pmN6SJgCUyIL63uq-uGcKWKFGQ5nI"
   }
 ]
