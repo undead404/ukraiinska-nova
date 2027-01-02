@@ -472,5 +472,26 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_ljVcdIrUwUTkGdBrP2B8mf7rS1qWbB56I"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2027-01-02T01:43:24.644Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "СЗЧ"
+    ],
+    "artistsPopularity": 3,
+    "imageUrl": "https://yt3.googleusercontent.com/6f0XKJcJTRxWPX5Wtxg99FgE1nDo3_4G79DsFqbZbDGftPmadfIyKJ82AulBBzpzdiHC7ajb1BbnRZ6b=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "punk rock"
+    ],
+    "title": "March",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_kgASxLwmtkepImurf3BQ7OEfW4gL8p020"
   }
 ]

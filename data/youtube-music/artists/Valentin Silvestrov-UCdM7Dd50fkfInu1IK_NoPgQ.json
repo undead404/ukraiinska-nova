@@ -482,5 +482,27 @@
     "totalTracks": null,
     "type": "album",
     "url": "https://music.youtube.com/playlist?list=OLAK5uy_mdVW8GVP7bvV0ITf-uxD4PRYI4cX6mUr8"
+  },
+  {
+    "appearanceLog": [
+      {
+        "time": "2027-01-02T01:45:12.038Z",
+        "type": "FOUND"
+      }
+    ],
+    "artists": [
+      "Valentin Silvestrov"
+    ],
+    "artistsPopularity": 5,
+    "imageUrl": "https://yt3.googleusercontent.com/FQvYDMqo06xwyNogUgZIjqT5ixE2S7Br_0WYrKWY-U-LziNemTS8ftKpqTPOvx1WUy-xCVIQidSS-zA=w544-h544-l90-rj",
+    "releaseDate": "2026",
+    "tags": [
+      "contemporary classical",
+      "Classical"
+    ],
+    "title": "Strings In the Background",
+    "totalTracks": null,
+    "type": "album",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_muJQo7rphaU5uRIE9P36Vi61D_l5s0ke0"
   }
 ]
